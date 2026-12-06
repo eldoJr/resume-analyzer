@@ -4,6 +4,7 @@ import { Link, NavLink, useLocation } from 'react-router'
 import { cx } from '../lib/format'
 import { useAccount } from '../lib/account'
 import { useI18n, type StringKey } from '../lib/i18n'
+import { Signature } from './Signature'
 import { buttonClass } from './styles'
 
 interface NavItem {
@@ -116,6 +117,7 @@ function SidebarBody({ onNavigate }: { onNavigate?: () => void }) {
         <div className="border-t border-border px-1 pt-4">
           <UserChip onNavigate={onNavigate} />
         </div>
+        <Signature className="px-1 text-caption text-foggy" />
       </div>
     </div>
   )
