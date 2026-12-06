@@ -1,0 +1,77 @@
+/*
+ * Design tokens, based on the public Airbnb DLS reference (unofficial, indicative values).
+ * https://www.designsystems.one/design-systems/airbnb-design
+ *
+ * Tailwind v4 turns the namespaced variables in @theme into utilities:
+ *   --color-*   -> bg-pink, text-hof, border-border
+ *   --text-*    -> text-heading-1 (with matching --text-*--line-height)
+ *   --radius-*  -> rounded-card, rounded-pill
+ *   --shadow-*  -> shadow-card
+ *   --ease-*    -> ease-default
+ *
+ * Contrast notes (WCAG AA, 4.5:1 for normal text on white):
+ *   - pink (#e61e4d) passes with white text, so it is the CTA and link color.
+ *   - rausch (#ff5a5f) and babu (#00a699) do NOT pass for text. Use them for
+ *     icons, gradients and decoration only.
+ */
+@theme {
+  /* Color */
+  --color-rausch: #ff5a5f; /* historic brand coral-red */
+  --color-pink: #e61e4d; /* CTA and links. Text use on white only (4.5:1); on light it drops to 4.2:1. */
+  --color-babu: #00a699; /* secondary accent, success icons */
+  --color-hof: #222222; /* primary text */
+  --color-foggy: #717171; /* secondary text */
+  --color-white: #ffffff; /* surfaces */
+  --color-light: #f7f7f7; /* subtle background */
+  --color-border: #dddddd; /* hairlines */
+
+  /* Extensions (not in the DLS reference). Each passes 4.5:1 as text on white and on light. */
+  --color-success: #00796f; /* darker babu, for text and icons */
+  --color-warning: #a35200;
+  --color-danger: #c13515;
+
+  /* Typography. Airbnb Cereal is proprietary and not bundled. DM Sans (OFL, bundled) is the close fallback. */
+  --font-sans: 'Airbnb Cereal VF', Circular, 'DM Sans Variable', -apple-system, 'Helvetica Neue', sans-serif;
+
+  --text-display: 3rem; /* 48px */
+  --text-display--line-height: 3.5rem; /* 56px */
+  --text-heading-1: 2rem; /* 32px */
+  --text-heading-1--line-height: 2.25rem; /* 36px */
+  --text-heading-2: 1.375rem; /* 22px */
+  --text-heading-2--line-height: 1.625rem; /* 26px */
+  --text-body: 1rem; /* 16px */
+  --text-body--line-height: 1.5rem; /* 24px */
+  --text-small: 0.875rem; /* 14px */
+  --text-small--line-height: 1.125rem; /* 18px */
+  /* Extension: labels, meta text and table headers. */
+  --text-caption: 0.75rem; /* 12px */
+  --text-caption--line-height: 1rem; /* 16px */
+
+  /* Radius */
+  --radius-small: 0.5rem; /* 8px */
+  --radius-card: 0.75rem; /* 12px */
+  --radius-pill: 9999px;
+
+  /* Elevation */
+  --shadow-card: 0 6px 16px rgb(0 0 0 / 0.12);
+  --shadow-floating: 0 3px 12px rgb(0 0 0 / 0.15);
+
+  /* Motion. Overriding the defaults makes every Tailwind transition use this curve and duration. */
+  --ease-default: cubic-bezier(0.2, 0, 0, 1);
+  --default-transition-duration: 250ms;
+  --default-transition-timing-function: cubic-bezier(0.2, 0, 0, 1);
+}
+
+/*
+ * Spacing scale on an 8px base. Tailwind's own spacing stays on a 4px step
+ * (p-2 = 8px, p-4 = 16px, p-6 = 24px, p-8 = 32px, p-12 = 48px, p-16 = 64px),
+ * so these map onto its utilities. The variables are for custom CSS.
+ */
+:root {
+  --space-1: 0.5rem; /* 8px */
+  --space-2: 1rem; /* 16px */
+  --space-3: 1.5rem; /* 24px */
+  --space-4: 2rem; /* 32px */
+  --space-5: 3rem; /* 48px */
+  --space-6: 4rem; /* 64px */
+}

@@ -1,0 +1,20 @@
+Sam Rivera
+sam.rivera@example.com · +44 20 7946 0444 · Leeds, UK · github.com/samrivera
+
+Summary
+Recent computer science graduate with one year of internship experience in Python and React.
+
+Experience
+Software Engineering Intern, Pixel Forge — Jul 2024 – Jul 2025
+- Built a React dashboard that reduced support tickets by 18%.
+- Wrote Python scripts and unit tests with pytest for a data import tool.
+- Used Git and Docker in a team of 6.
+
+Education
+BSc Computer Science, University of Leeds — 2021 – 2024
+
+Skills
+Python, React, JavaScript, SQL, Git, Docker, Communication
+
+Projects
+Habit tracker web app in React with 200 weekly users.

@@ -1,0 +1,23 @@
+Elena Petrov
+elena.petrov@example.com · +44 20 7946 0555 · Manchester, UK · linkedin.com/in/elenapetrov
+
+Summary
+Senior Java engineer with 11 years of experience in enterprise platforms.
+
+Experience
+Lead Engineer, Meridian Bank — Feb 2016 – Present
+- Led a team of 8 building Spring Boot microservices that process 2 million payments a day.
+- Migrated a MySQL estate to AWS, cutting infrastructure cost by 27%.
+- Introduced Docker and Jenkins pipelines, reducing release time from 3 days to 4 hours.
+- Built Angular front ends for internal tools used by 600 staff.
+Software Engineer, Atlas Insurance — Aug 2012 – Jan 2016
+- Developed REST services in Java for claims handling.
+
+Education
+MSc Software Engineering, University of Manchester — 2010 – 2012
+
+Skills
+Java, Spring, Angular, MySQL, REST APIs, Docker, AWS, Agile, Leadership
+
+Certifications
+Oracle Certified Professional, Java SE

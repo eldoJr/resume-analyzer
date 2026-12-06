@@ -1,0 +1,889 @@
+{
+ "resume": "Alex Morgan\nFull Stack Developer\nalex.morgan@example.com · +44 20 7946 0958 · London, UK · github.com/alexmorgan\n\nSummary\nFull stack developer with 5 years of experience building web applications with Python, React and PostgreSQL. I enjoy turning messy product requirements into reliable, well-tested software.\n\nExperience\nSenior Software Engineer, Brightwave Analytics — 2022 – Present\n- Built a Flask and React reporting platform used by 3,200 customers across 14 countries.\n- Cut average API response time by 45% by adding Redis caching and rewriting slow SQL queries.\n- Led a team of 4 engineers through a migration from a monolith to Docker-based services on AWS.\n- Introduced pytest and GitHub Actions, raising test coverage from 38% to 81%.\n\nSoftware Engineer, Northlane Digital — 2019 – 2022\n- Developed REST APIs in Python and Node.js for an e-commerce client processing $2M in monthly orders.\n- Designed a PostgreSQL schema for inventory and orders, supporting 120,000 SKUs.\n- Worked with designers in Figma to ship a React component library adopted by 6 product teams.\n- Mentored 2 junior developers and ran weekly code reviews.\n\nProjects\nResumeIQ — An NLP tool that compares resumes with job descriptions using spaCy and scikit-learn.\nOpen-source contributor to a TypeScript form validation library with 1,500 GitHub stars.\n\nEducation\nBSc Computer Science, University of Leeds — 2015 – 2019\n\nSkills\nPython, JavaScript, TypeScript, React, Flask, Node.js, PostgreSQL, Redis, Docker, AWS, Git, REST APIs, pytest, Agile, Communication",
+ "cases": [
+  {
+   "job": {
+    "title": "Senior Full Stack Developer",
+    "company": "Lumen Health",
+    "description": "We are looking for a Senior Full Stack Developer to build patient-facing products used by millions.\n\nWhat you'll do\n- Design and build features end to end with Python, Django and React.\n- Build and maintain REST APIs and GraphQL services backed by PostgreSQL.\n- Deploy services with Docker and Kubernetes on AWS, using CI/CD pipelines.\n- Write automated tests and review code to keep quality high.\n- Work with product managers and designers in an Agile team, communicating clearly with stakeholders.\n\nWhat we need\n- 5+ years of professional software development experience.\n- Strong experience with Python, React, TypeScript and PostgreSQL.\n- Experience with Git and modern deployment practices.\n\nNice to have\n- Experience with Terraform is a plus.\n- Knowledge of healthcare data standards is a bonus."
+   },
+   "expected": {
+    "overall": 67,
+    "breakdown": [
+     [
+      "skills",
+      69,
+      "10 of 15 skills from the job appear in your resume."
+     ],
+     [
+      "semantic",
+      62,
+      "How closely the language of your resume follows the job description."
+     ],
+     [
+      "experience",
+      76,
+      "About 7 years against 5+ requested. 57% of required skills are used in your roles."
+     ],
+     [
+      "keywords",
+      33,
+      "4 of 12 key terms from the job appear in your resume."
+     ],
+     [
+      "structure",
+      91,
+      "6 of 7 standard sections, 236 words, 10 quantified points."
+     ]
+    ],
+    "matched": [
+     "Python",
+     "React",
+     "PostgreSQL",
+     "REST APIs",
+     "Docker",
+     "AWS",
+     "CI/CD",
+     "Agile",
+     "TypeScript",
+     "Git"
+    ],
+    "missing": [
+     "Django",
+     "GraphQL",
+     "Kubernetes",
+     "Stakeholder Management",
+     "Terraform"
+    ],
+    "additional": [
+     "JavaScript",
+     "SQL",
+     "Node.js",
+     "Flask",
+     "Scikit-learn",
+     "NLP",
+     "spaCy",
+     "Redis",
+     "Figma",
+     "Unit Testing",
+     "Communication",
+     "Leadership"
+    ],
+    "keywords": [
+     {
+      "term": "product",
+      "jobCount": 2,
+      "resumeCount": 2
+     },
+     {
+      "term": "service",
+      "jobCount": 2,
+      "resumeCount": 1
+     },
+     {
+      "term": "patient-facing",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "communicating",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "deployment",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "healthcare",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "automated",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "designer",
+      "jobCount": 1,
+      "resumeCount": 1
+     },
+     {
+      "term": "maintain",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "pipeline",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "practice",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "software",
+      "jobCount": 1,
+      "resumeCount": 3
+     }
+    ],
+    "sections": [
+     {
+      "name": "Contact details",
+      "present": true
+     },
+     {
+      "name": "Professional summary",
+      "present": true
+     },
+     {
+      "name": "Work experience",
+      "present": true
+     },
+     {
+      "name": "Education",
+      "present": true
+     },
+     {
+      "name": "Skills",
+      "present": true
+     },
+     {
+      "name": "Projects",
+      "present": true
+     },
+     {
+      "name": "Certifications",
+      "present": false
+     }
+    ],
+    "strengths": [
+     "Covers 10 of 14 required skills, including Python, React, PostgreSQL.",
+     "Experience meets the 5+ year requirement.",
+     "10 achievements are backed by numbers, which makes impact easy to judge.",
+     "All the sections recruiters expect are present and easy to find.",
+     "Brings extra skills the role doesn't ask for: JavaScript, SQL, Node.js."
+    ],
+    "gaps": [
+     "Required skills not found: Django, GraphQL, Kubernetes, Stakeholder Management.",
+     "Key terms like \"patient-facing\", \"communicating\", \"deployment\" are missing."
+    ],
+    "recs": [
+     [
+      "high",
+      "Show your Django experience"
+     ],
+     [
+      "high",
+      "Show your GraphQL experience"
+     ],
+     [
+      "high",
+      "Show your Kubernetes experience"
+     ],
+     [
+      "high",
+      "Show your Stakeholder Management experience"
+     ],
+     [
+      "medium",
+      "Mention Terraform if you have used it"
+     ],
+     [
+      "medium",
+      "Mirror the language of the job description"
+     ],
+     [
+      "low",
+      "List relevant certifications"
+     ]
+    ],
+    "stats": {
+     "words": 236,
+     "quantifiedBullets": 10,
+     "yearsFound": 7,
+     "yearsRequired": 5
+    }
+   },
+   "ats": [
+    [
+     "contact",
+     "pass",
+     "Email and phone found."
+    ],
+    [
+     "headings",
+     "pass",
+     "Summary, Experience, Education and Skills found."
+    ],
+    [
+     "dates",
+     "pass",
+     "Dates follow one style."
+    ],
+    [
+     "layout",
+     "pass",
+     "No signs of columns or tables."
+    ],
+    [
+     "symbols",
+     "pass",
+     "No decorative symbols."
+    ],
+    [
+     "bullets",
+     "pass",
+     "8 bullet lines found."
+    ],
+    [
+     "metrics",
+     "pass",
+     "8 bullets include a number."
+    ],
+    [
+     "length",
+     "warn",
+     "236 words."
+    ],
+    [
+     "links",
+     "pass",
+     "A profile or portfolio link was found."
+    ],
+    [
+     "caps",
+     "pass",
+     "No long all-caps lines."
+    ]
+   ],
+   "insight": {
+    "seniority": "Senior",
+    "years": 5,
+    "workMode": "Not stated",
+    "keywords": [
+     "product",
+     "service",
+     "patient-facing",
+     "communicating",
+     "stakeholder",
+     "deployment",
+     "healthcare",
+     "automated",
+     "developer",
+     "kubernete",
+     "designer",
+     "maintain"
+    ],
+    "responsibilities": [
+     "Design and build features end to end with Python, Django and React.",
+     "Build and maintain REST APIs and GraphQL services backed by PostgreSQL.",
+     "Deploy services with Docker and Kubernetes on AWS, using CI/CD pipelines.",
+     "Write automated tests and review code to keep quality high.",
+     "Work with product managers and designers in an Agile team, communicating clearly with stakeholders.",
+     "5+ years of professional software development experience."
+    ],
+    "words": 129
+   }
+  },
+  {
+   "job": {
+    "title": "Data Analyst",
+    "company": "Northwind Retail",
+    "description": "Northwind Retail is hiring a Data Analyst to turn sales and customer data into decisions.\n\nResponsibilities\n- Write SQL to analyse sales, inventory and customer behaviour.\n- Build dashboards in Tableau or Power BI for regional managers.\n- Design and evaluate A/B testing for pricing and promotions.\n- Present findings to stakeholders with clear communication and data visualization.\n\nRequirements\n- 2+ years of experience in an analytics role.\n- Strong SQL and Excel, and working knowledge of Python with Pandas.\n- Solid grounding in statistics.\n\nPreferred\n- Experience with Snowflake or BigQuery is a plus."
+   },
+   "expected": {
+    "overall": 34,
+    "breakdown": [
+     [
+      "skills",
+      25,
+      "3 of 13 skills from the job appear in your resume."
+     ],
+     [
+      "semantic",
+      10,
+      "How closely the language of your resume follows the job description."
+     ],
+     [
+      "experience",
+      55,
+      "About 7 years against 2+ requested. 18% of required skills are used in your roles."
+     ],
+     [
+      "keywords",
+      25,
+      "3 of 12 key terms from the job appear in your resume."
+     ],
+     [
+      "structure",
+      91,
+      "6 of 7 standard sections, 236 words, 10 quantified points."
+     ]
+    ],
+    "matched": [
+     "SQL",
+     "Communication",
+     "Python"
+    ],
+    "missing": [
+     "Tableau",
+     "Power BI",
+     "A/B Testing",
+     "Data Visualization",
+     "Stakeholder Management",
+     "Pandas",
+     "Excel",
+     "Statistics",
+     "Snowflake",
+     "BigQuery"
+    ],
+    "additional": [
+     "JavaScript",
+     "TypeScript",
+     "React",
+     "Node.js",
+     "Flask",
+     "Scikit-learn",
+     "NLP",
+     "spaCy",
+     "PostgreSQL",
+     "Redis",
+     "REST APIs",
+     "Git",
+     "Docker",
+     "AWS",
+     "CI/CD",
+     "Figma",
+     "Unit Testing",
+     "Agile",
+     "Leadership"
+    ],
+    "keywords": [
+     {
+      "term": "customer",
+      "jobCount": 2,
+      "resumeCount": 1
+     },
+     {
+      "term": "sale",
+      "jobCount": 2,
+      "resumeCount": 0
+     },
+     {
+      "term": "behaviour",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "dashboard",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "inventory",
+      "jobCount": 1,
+      "resumeCount": 1
+     },
+     {
+      "term": "promotion",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "analytic",
+      "jobCount": 1,
+      "resumeCount": 1
+     },
+     {
+      "term": "decision",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "evaluate",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "regional",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "analyse",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "finding",
+      "jobCount": 1,
+      "resumeCount": 0
+     }
+    ],
+    "sections": [
+     {
+      "name": "Contact details",
+      "present": true
+     },
+     {
+      "name": "Professional summary",
+      "present": true
+     },
+     {
+      "name": "Work experience",
+      "present": true
+     },
+     {
+      "name": "Education",
+      "present": true
+     },
+     {
+      "name": "Skills",
+      "present": true
+     },
+     {
+      "name": "Projects",
+      "present": true
+     },
+     {
+      "name": "Certifications",
+      "present": false
+     }
+    ],
+    "strengths": [
+     "Experience meets the 2+ year requirement.",
+     "10 achievements are backed by numbers, which makes impact easy to judge.",
+     "All the sections recruiters expect are present and easy to find.",
+     "Brings extra skills the role doesn't ask for: JavaScript, TypeScript, React."
+    ],
+    "gaps": [
+     "Required skills not found: Tableau, Power BI, A/B Testing, Data Visualization, Stakeholder Management, Pandas, Excel, Statistics.",
+     "Key terms like \"sale\", \"behaviour\", \"dashboard\" are missing."
+    ],
+    "recs": [
+     [
+      "high",
+      "Show your Tableau experience"
+     ],
+     [
+      "high",
+      "Show your Power BI experience"
+     ],
+     [
+      "high",
+      "Show your A/B Testing experience"
+     ],
+     [
+      "high",
+      "Show your Data Visualization experience"
+     ],
+     [
+      "medium",
+      "Mention Snowflake if you have used it"
+     ],
+     [
+      "medium",
+      "Mention BigQuery if you have used it"
+     ],
+     [
+      "medium",
+      "Mirror the language of the job description"
+     ],
+     [
+      "low",
+      "List relevant certifications"
+     ]
+    ],
+    "stats": {
+     "words": 236,
+     "quantifiedBullets": 10,
+     "yearsFound": 7,
+     "yearsRequired": 2
+    }
+   },
+   "ats": [
+    [
+     "contact",
+     "pass",
+     "Email and phone found."
+    ],
+    [
+     "headings",
+     "pass",
+     "Summary, Experience, Education and Skills found."
+    ],
+    [
+     "dates",
+     "pass",
+     "Dates follow one style."
+    ],
+    [
+     "layout",
+     "pass",
+     "No signs of columns or tables."
+    ],
+    [
+     "symbols",
+     "pass",
+     "No decorative symbols."
+    ],
+    [
+     "bullets",
+     "pass",
+     "8 bullet lines found."
+    ],
+    [
+     "metrics",
+     "pass",
+     "8 bullets include a number."
+    ],
+    [
+     "length",
+     "warn",
+     "236 words."
+    ],
+    [
+     "links",
+     "pass",
+     "A profile or portfolio link was found."
+    ],
+    [
+     "caps",
+     "pass",
+     "No long all-caps lines."
+    ]
+   ],
+   "insight": {
+    "seniority": "Not stated",
+    "years": 2,
+    "workMode": "Not stated",
+    "keywords": [
+     "data",
+     "customer",
+     "sale",
+     "visualization",
+     "stakeholder",
+     "behaviour",
+     "dashboard",
+     "inventory",
+     "northwind",
+     "promotion",
+     "statistic",
+     "analytic"
+    ],
+    "responsibilities": [
+     "Write SQL to analyse sales, inventory and customer behaviour.",
+     "Build dashboards in Tableau or Power BI for regional managers.",
+     "Design and evaluate A/B testing for pricing and promotions.",
+     "Present findings to stakeholders with clear communication and data visualization.",
+     "2+ years of experience in an analytics role.",
+     "Strong SQL and Excel, and working knowledge of Python with Pandas."
+    ],
+    "words": 95
+   }
+  },
+  {
+   "job": {
+    "title": "Machine Learning Engineer, NLP",
+    "company": "Parsec AI",
+    "description": "Parsec AI builds language models for legal documents. We need a Machine Learning Engineer focused on NLP.\n\nYou will\n- Train and evaluate NLP models with PyTorch and spaCy.\n- Build data pipelines and ETL jobs in Python.\n- Serve models behind FastAPI services on GCP with Docker.\n- Collaborate with researchers and product teams in a cross-functional setting.\n\nYou have\n- 3+ years of experience in machine learning or deep learning.\n- Strong Python, NumPy, Pandas and Scikit-learn skills.\n- Experience shipping models to production.\n\nNice to have\n- Experience with Kubernetes or TensorFlow is a plus."
+   },
+   "expected": {
+    "overall": 37,
+    "breakdown": [
+     [
+      "skills",
+      33,
+      "5 of 16 skills from the job appear in your resume."
+     ],
+     [
+      "semantic",
+      16,
+      "How closely the language of your resume follows the job description."
+     ],
+     [
+      "experience",
+      53,
+      "About 7 years against 3+ requested. 14% of required skills are used in your roles."
+     ],
+     [
+      "keywords",
+      17,
+      "2 of 12 key terms from the job appear in your resume."
+     ],
+     [
+      "structure",
+      91,
+      "6 of 7 standard sections, 236 words, 10 quantified points."
+     ]
+    ],
+    "matched": [
+     "NLP",
+     "spaCy",
+     "Python",
+     "Docker",
+     "Scikit-learn"
+    ],
+    "missing": [
+     "Machine Learning",
+     "PyTorch",
+     "ETL",
+     "FastAPI",
+     "GCP",
+     "Collaboration",
+     "Deep Learning",
+     "Pandas",
+     "NumPy",
+     "TensorFlow",
+     "Kubernetes"
+    ],
+    "additional": [
+     "JavaScript",
+     "TypeScript",
+     "SQL",
+     "React",
+     "Node.js",
+     "Flask",
+     "PostgreSQL",
+     "Redis",
+     "REST APIs",
+     "Git",
+     "AWS",
+     "CI/CD",
+     "Figma",
+     "Unit Testing",
+     "Agile",
+     "Communication",
+     "Leadership"
+    ],
+    "keywords": [
+     {
+      "term": "model",
+      "jobCount": 4,
+      "resumeCount": 0
+     },
+     {
+      "term": "cross-functional",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "collaborate",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "production",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "researcher",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "document",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "evaluate",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "language",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "pipeline",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "shipping",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "product",
+      "jobCount": 1,
+      "resumeCount": 2
+     },
+     {
+      "term": "service",
+      "jobCount": 1,
+      "resumeCount": 1
+     }
+    ],
+    "sections": [
+     {
+      "name": "Contact details",
+      "present": true
+     },
+     {
+      "name": "Professional summary",
+      "present": true
+     },
+     {
+      "name": "Work experience",
+      "present": true
+     },
+     {
+      "name": "Education",
+      "present": true
+     },
+     {
+      "name": "Skills",
+      "present": true
+     },
+     {
+      "name": "Projects",
+      "present": true
+     },
+     {
+      "name": "Certifications",
+      "present": false
+     }
+    ],
+    "strengths": [
+     "Experience meets the 3+ year requirement.",
+     "10 achievements are backed by numbers, which makes impact easy to judge.",
+     "All the sections recruiters expect are present and easy to find.",
+     "Brings extra skills the role doesn't ask for: JavaScript, TypeScript, SQL."
+    ],
+    "gaps": [
+     "Required skills not found: Machine Learning, PyTorch, ETL, FastAPI, GCP, Collaboration, Deep Learning, Pandas, NumPy.",
+     "Key terms like \"model\", \"cross-functional\", \"collaborate\" are missing."
+    ],
+    "recs": [
+     [
+      "high",
+      "Show your Machine Learning experience"
+     ],
+     [
+      "high",
+      "Show your PyTorch experience"
+     ],
+     [
+      "high",
+      "Show your ETL experience"
+     ],
+     [
+      "high",
+      "Show your FastAPI experience"
+     ],
+     [
+      "medium",
+      "Mention TensorFlow if you have used it"
+     ],
+     [
+      "medium",
+      "Mention Kubernetes if you have used it"
+     ],
+     [
+      "medium",
+      "Mirror the language of the job description"
+     ],
+     [
+      "low",
+      "List relevant certifications"
+     ]
+    ],
+    "stats": {
+     "words": 236,
+     "quantifiedBullets": 10,
+     "yearsFound": 7,
+     "yearsRequired": 3
+    }
+   },
+   "ats": [
+    [
+     "contact",
+     "pass",
+     "Email and phone found."
+    ],
+    [
+     "headings",
+     "pass",
+     "Summary, Experience, Education and Skills found."
+    ],
+    [
+     "dates",
+     "pass",
+     "Dates follow one style."
+    ],
+    [
+     "layout",
+     "pass",
+     "No signs of columns or tables."
+    ],
+    [
+     "symbols",
+     "pass",
+     "No decorative symbols."
+    ],
+    [
+     "bullets",
+     "pass",
+     "8 bullet lines found."
+    ],
+    [
+     "metrics",
+     "pass",
+     "8 bullets include a number."
+    ],
+    [
+     "length",
+     "warn",
+     "236 words."
+    ],
+    [
+     "links",
+     "pass",
+     "A profile or portfolio link was found."
+    ],
+    [
+     "caps",
+     "pass",
+     "No long all-caps lines."
+    ]
+   ],
+   "insight": {
+    "seniority": "Not stated",
+    "years": 3,
+    "workMode": "Not stated",
+    "keywords": [
+     "model",
+     "learning",
+     "machine",
+     "cross-functional",
+     "collaborate",
+     "production",
+     "researcher",
+     "kubernete",
+     "document",
+     "engineer",
+     "evaluate",
+     "language"
+    ],
+    "responsibilities": [
+     "Train and evaluate NLP models with PyTorch and spaCy.",
+     "Build data pipelines and ETL jobs in Python.",
+     "Serve models behind FastAPI services on GCP with Docker.",
+     "Collaborate with researchers and product teams in a cross-functional setting.",
+     "3+ years of experience in machine learning or deep learning.",
+     "Strong Python, NumPy, Pandas and Scikit-learn skills."
+    ],
+    "words": 98
+   }
+  }
+ ]
+}

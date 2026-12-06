@@ -1,0 +1,16 @@
+Dana Wu
+dana.wu@example.com · +44 20 7946 0333 · London
+
+Summary
+Hard-working professional.
+
+Experience
+Barista, Corner Coffee — Sep 2020 – Present
+- Served customers and handled cash.
+- Trained 3 new colleagues.
+
+Education
+College diploma — 2018 – 2020
+
+Skills
+Python, Django, React, TypeScript, GraphQL, PostgreSQL, REST APIs, Docker, Kubernetes, AWS, Terraform, CI/CD, Node.js, Redis, Communication, Stakeholder Management, Leadership, Agile

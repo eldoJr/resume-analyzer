@@ -1,0 +1,28 @@
+Priya Nair
+priya.nair@example.com · +44 20 7946 0111 · London, UK · linkedin.com/in/priyanair
+
+Summary
+Full stack engineer with 8 years of experience building patient and consumer products in Python, Django and React.
+
+Experience
+Staff Software Engineer, Orbit Health — Mar 2021 – Present
+- Led a team of 5 engineers delivering a GraphQL API and React front end used by 1.2 million patients.
+- Moved 14 services to Kubernetes on AWS with Terraform, cutting deployment time from 40 minutes to 6.
+- Partnered with clinical stakeholders to scope a REST integration, reducing manual entry by 35%.
+- Introduced CI/CD pipelines with Docker and GitHub Actions, raising test coverage from 52% to 88%.
+Senior Software Engineer, Bluefin Systems — Jun 2017 – Feb 2021
+- Built Django and PostgreSQL services processing 3 million records a day.
+- Mentored 4 junior developers and ran weekly code reviews.
+- Wrote TypeScript and React components for a design system used by 9 teams.
+
+Education
+BSc Computer Science, University of Manchester — 2013 – 2017
+
+Skills
+Python, Django, React, TypeScript, GraphQL, PostgreSQL, REST APIs, Docker, Kubernetes, AWS, Terraform, CI/CD, Communication, Stakeholder Management
+
+Projects
+Open-source Django package for audit logging with 800 GitHub stars.
+
+Certifications
+AWS Certified Developer – Associate

@@ -1,0 +1,553 @@
+[
+ {
+  "name": "Python",
+  "category": "technical",
+  "aliases": [],
+  "family": "language",
+  "caseSensitive": false
+ },
+ {
+  "name": "JavaScript",
+  "category": "technical",
+  "aliases": [
+   "JS",
+   "ES6"
+  ],
+  "family": "language",
+  "caseSensitive": false
+ },
+ {
+  "name": "TypeScript",
+  "category": "technical",
+  "aliases": [],
+  "family": "language",
+  "caseSensitive": false
+ },
+ {
+  "name": "Java",
+  "category": "technical",
+  "aliases": [],
+  "family": "language",
+  "caseSensitive": false
+ },
+ {
+  "name": "Go",
+  "category": "technical",
+  "aliases": [
+   "Golang"
+  ],
+  "family": "language",
+  "caseSensitive": true
+ },
+ {
+  "name": "C#",
+  "category": "technical",
+  "aliases": [],
+  "family": "language",
+  "caseSensitive": false
+ },
+ {
+  "name": "C++",
+  "category": "technical",
+  "aliases": [],
+  "family": "language",
+  "caseSensitive": false
+ },
+ {
+  "name": "SQL",
+  "category": "technical",
+  "aliases": [],
+  "family": "database",
+  "caseSensitive": false
+ },
+ {
+  "name": "R",
+  "category": "technical",
+  "aliases": [],
+  "family": "language",
+  "caseSensitive": true
+ },
+ {
+  "name": "HTML",
+  "category": "technical",
+  "aliases": [
+   "HTML5"
+  ],
+  "family": "frontend",
+  "caseSensitive": false
+ },
+ {
+  "name": "CSS",
+  "category": "technical",
+  "aliases": [
+   "CSS3"
+  ],
+  "family": "frontend",
+  "caseSensitive": false
+ },
+ {
+  "name": "React",
+  "category": "technical",
+  "aliases": [
+   "React.js",
+   "ReactJS"
+  ],
+  "family": "frontend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Next.js",
+  "category": "technical",
+  "aliases": [
+   "NextJS"
+  ],
+  "family": "frontend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Vue",
+  "category": "technical",
+  "aliases": [
+   "Vue.js"
+  ],
+  "family": "frontend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Angular",
+  "category": "technical",
+  "aliases": [],
+  "family": "frontend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Node.js",
+  "category": "technical",
+  "aliases": [
+   "Node",
+   "NodeJS"
+  ],
+  "family": "backend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Express",
+  "category": "technical",
+  "aliases": [
+   "Express.js",
+   "ExpressJS",
+   "express server",
+   "express app",
+   "express middleware",
+   "express router",
+   "Node/Express",
+   "Node.js/Express",
+   "Node and Express",
+   "Node.js and Express",
+   "Node, Express"
+  ],
+  "family": "backend",
+  "caseSensitive": true
+ },
+ {
+  "name": "Django",
+  "category": "technical",
+  "aliases": [],
+  "family": "backend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Flask",
+  "category": "technical",
+  "aliases": [],
+  "family": "backend",
+  "caseSensitive": false
+ },
+ {
+  "name": "FastAPI",
+  "category": "technical",
+  "aliases": [],
+  "family": "backend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Spring",
+  "category": "technical",
+  "aliases": [
+   "Spring Boot",
+   "Spring Framework"
+  ],
+  "family": "backend",
+  "caseSensitive": true
+ },
+ {
+  "name": ".NET",
+  "category": "technical",
+  "aliases": [
+   "ASP.NET"
+  ],
+  "family": "backend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Tailwind CSS",
+  "category": "technical",
+  "aliases": [
+   "Tailwind"
+  ],
+  "family": "frontend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Pandas",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "NumPy",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "Scikit-learn",
+  "category": "technical",
+  "aliases": [
+   "sklearn"
+  ],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "TensorFlow",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "PyTorch",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "NLP",
+  "category": "technical",
+  "aliases": [
+   "Natural Language Processing"
+  ],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "Machine Learning",
+  "category": "technical",
+  "aliases": [
+   "ML"
+  ],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "Deep Learning",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "spaCy",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "Data Visualization",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "Statistics",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "A/B Testing",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "ETL",
+  "category": "technical",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "PostgreSQL",
+  "category": "tool",
+  "aliases": [
+   "Postgres"
+  ],
+  "family": "database",
+  "caseSensitive": false
+ },
+ {
+  "name": "MySQL",
+  "category": "tool",
+  "aliases": [],
+  "family": "database",
+  "caseSensitive": false
+ },
+ {
+  "name": "MongoDB",
+  "category": "tool",
+  "aliases": [],
+  "family": "database",
+  "caseSensitive": false
+ },
+ {
+  "name": "Redis",
+  "category": "tool",
+  "aliases": [],
+  "family": "database",
+  "caseSensitive": false
+ },
+ {
+  "name": "Elasticsearch",
+  "category": "tool",
+  "aliases": [],
+  "family": "database",
+  "caseSensitive": false
+ },
+ {
+  "name": "Snowflake",
+  "category": "tool",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "BigQuery",
+  "category": "tool",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "REST APIs",
+  "category": "technical",
+  "aliases": [
+   "REST",
+   "RESTful",
+   "REST API",
+   "RESTful API",
+   "RESTful APIs",
+   "REST endpoints",
+   "RESTful services",
+   "RESTful web services"
+  ],
+  "family": "backend",
+  "caseSensitive": false
+ },
+ {
+  "name": "GraphQL",
+  "category": "technical",
+  "aliases": [],
+  "family": "backend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Microservices",
+  "category": "technical",
+  "aliases": [],
+  "family": "backend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Git",
+  "category": "tool",
+  "aliases": [
+   "GitHub",
+   "GitLab"
+  ],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "Docker",
+  "category": "tool",
+  "aliases": [],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "Kubernetes",
+  "category": "tool",
+  "aliases": [
+   "K8s"
+  ],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "AWS",
+  "category": "tool",
+  "aliases": [
+   "Amazon Web Services"
+  ],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "Azure",
+  "category": "tool",
+  "aliases": [],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "GCP",
+  "category": "tool",
+  "aliases": [
+   "Google Cloud"
+  ],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "CI/CD",
+  "category": "tool",
+  "aliases": [
+   "GitHub Actions",
+   "Jenkins"
+  ],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "Terraform",
+  "category": "tool",
+  "aliases": [],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "Linux",
+  "category": "tool",
+  "aliases": [],
+  "family": "infrastructure",
+  "caseSensitive": false
+ },
+ {
+  "name": "Tableau",
+  "category": "tool",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "Power BI",
+  "category": "tool",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": false
+ },
+ {
+  "name": "Excel",
+  "category": "tool",
+  "aliases": [],
+  "family": "data",
+  "caseSensitive": true
+ },
+ {
+  "name": "Figma",
+  "category": "tool",
+  "aliases": [],
+  "family": "frontend",
+  "caseSensitive": false
+ },
+ {
+  "name": "Jira",
+  "category": "tool",
+  "aliases": [],
+  "family": "practice",
+  "caseSensitive": false
+ },
+ {
+  "name": "Unit Testing",
+  "category": "technical",
+  "aliases": [
+   "pytest",
+   "Jest",
+   "TDD"
+  ],
+  "family": "practice",
+  "caseSensitive": false
+ },
+ {
+  "name": "Agile",
+  "category": "soft",
+  "aliases": [
+   "Scrum"
+  ],
+  "family": "practice",
+  "caseSensitive": false
+ },
+ {
+  "name": "Communication",
+  "category": "soft",
+  "aliases": [],
+  "family": "soft",
+  "caseSensitive": false
+ },
+ {
+  "name": "Leadership",
+  "category": "soft",
+  "aliases": [
+   "led a team",
+   "mentored"
+  ],
+  "family": "soft",
+  "caseSensitive": false
+ },
+ {
+  "name": "Collaboration",
+  "category": "soft",
+  "aliases": [
+   "cross-functional"
+  ],
+  "family": "soft",
+  "caseSensitive": false
+ },
+ {
+  "name": "Problem Solving",
+  "category": "soft",
+  "aliases": [
+   "problem-solving"
+  ],
+  "family": "soft",
+  "caseSensitive": false
+ },
+ {
+  "name": "Stakeholder Management",
+  "category": "soft",
+  "aliases": [
+   "stakeholders"
+  ],
+  "family": "soft",
+  "caseSensitive": false
+ }
+]

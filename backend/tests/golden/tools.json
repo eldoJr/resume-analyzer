@@ -1,0 +1,1226 @@
+{
+ "cases": [
+  {
+   "analysis": {
+    "id": "g0",
+    "createdAt": "2026-12-06T07:31:02.972Z",
+    "resumeFileName": "r.pdf",
+    "job": {
+     "title": "Senior Full Stack Developer",
+     "company": "Lumen Health",
+     "description": "We are looking for a Senior Full Stack Developer to build patient-facing products used by millions.\n\nWhat you'll do\n- Design and build features end to end with Python, Django and React.\n- Build and maintain REST APIs and GraphQL services backed by PostgreSQL.\n- Deploy services with Docker and Kubernetes on AWS, using CI/CD pipelines.\n- Write automated tests and review code to keep quality high.\n- Work with product managers and designers in an Agile team, communicating clearly with stakeholders.\n\nWhat we need\n- 5+ years of professional software development experience.\n- Strong experience with Python, React, TypeScript and PostgreSQL.\n- Experience with Git and modern deployment practices.\n\nNice to have\n- Experience with Terraform is a plus.\n- Knowledge of healthcare data standards is a bonus."
+    },
+    "overall": 67,
+    "breakdown": [
+     {
+      "key": "skills",
+      "label": "Skills compatibility",
+      "weight": 0.35,
+      "score": 69,
+      "note": "10 of 15 skills from the job appear in your resume."
+     },
+     {
+      "key": "semantic",
+      "label": "Content similarity",
+      "weight": 0.25,
+      "score": 62,
+      "note": "How closely the language of your resume follows the job description."
+     },
+     {
+      "key": "experience",
+      "label": "Experience relevance",
+      "weight": 0.2,
+      "score": 76,
+      "note": "About 7 years against 5+ requested. 57% of required skills are used in your roles."
+     },
+     {
+      "key": "keywords",
+      "label": "Keyword coverage",
+      "weight": 0.1,
+      "score": 33,
+      "note": "4 of 12 key terms from the job appear in your resume."
+     },
+     {
+      "key": "structure",
+      "label": "Resume structure",
+      "weight": 0.1,
+      "score": 91,
+      "note": "6 of 7 standard sections, 236 words, 10 quantified points."
+     }
+    ],
+    "skills": {
+     "matched": [
+      {
+       "name": "Python",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "React",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "PostgreSQL",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "REST APIs",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Docker",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "AWS",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "CI/CD",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "Agile",
+       "category": "soft",
+       "importance": "required"
+      },
+      {
+       "name": "TypeScript",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Git",
+       "category": "tool",
+       "importance": "required"
+      }
+     ],
+     "missing": [
+      {
+       "name": "Django",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "GraphQL",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Kubernetes",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "Stakeholder Management",
+       "category": "soft",
+       "importance": "required"
+      },
+      {
+       "name": "Terraform",
+       "category": "tool",
+       "importance": "preferred"
+      }
+     ],
+     "additional": [
+      "JavaScript",
+      "SQL",
+      "Node.js",
+      "Flask",
+      "Scikit-learn",
+      "NLP",
+      "spaCy",
+      "Redis",
+      "Figma",
+      "Unit Testing",
+      "Communication",
+      "Leadership"
+     ]
+    },
+    "keywords": [
+     {
+      "term": "product",
+      "jobCount": 2,
+      "resumeCount": 2
+     },
+     {
+      "term": "service",
+      "jobCount": 2,
+      "resumeCount": 1
+     },
+     {
+      "term": "patient-facing",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "communicating",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "deployment",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "healthcare",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "automated",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "designer",
+      "jobCount": 1,
+      "resumeCount": 1
+     },
+     {
+      "term": "maintain",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "pipeline",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "practice",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "software",
+      "jobCount": 1,
+      "resumeCount": 3
+     }
+    ],
+    "sections": [
+     {
+      "name": "Contact details",
+      "present": true
+     },
+     {
+      "name": "Professional summary",
+      "present": true
+     },
+     {
+      "name": "Work experience",
+      "present": true
+     },
+     {
+      "name": "Education",
+      "present": true
+     },
+     {
+      "name": "Skills",
+      "present": true
+     },
+     {
+      "name": "Projects",
+      "present": true
+     },
+     {
+      "name": "Certifications",
+      "present": false
+     }
+    ],
+    "strengths": [
+     "Covers 10 of 14 required skills, including Python, React, PostgreSQL.",
+     "Experience meets the 5+ year requirement.",
+     "10 achievements are backed by numbers, which makes impact easy to judge.",
+     "All the sections recruiters expect are present and easy to find.",
+     "Brings extra skills the role doesn't ask for: JavaScript, SQL, Node.js."
+    ],
+    "gaps": [
+     "Required skills not found: Django, GraphQL, Kubernetes, Stakeholder Management.",
+     "Key terms like \"patient-facing\", \"communicating\", \"deployment\" are missing."
+    ],
+    "recommendations": [
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your Django experience",
+      "detail": "Django is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g0-r1"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your GraphQL experience",
+      "detail": "GraphQL is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g0-r2"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your Kubernetes experience",
+      "detail": "Kubernetes is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g0-r3"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your Stakeholder Management experience",
+      "detail": "Stakeholder Management is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g0-r4"
+     },
+     {
+      "priority": "medium",
+      "area": "Skills",
+      "title": "Mention Terraform if you have used it",
+      "detail": "Terraform is listed as a plus. A single line in a relevant project is enough to be recognised.",
+      "id": "g0-r5"
+     },
+     {
+      "priority": "medium",
+      "area": "Keywords",
+      "title": "Mirror the language of the job description",
+      "detail": "Terms like \"patient-facing\", \"communicating\", \"deployment\", \"healthcare\" appear in the job but not in your resume. Where they describe work you have done, use the same words.",
+      "id": "g0-r6"
+     },
+     {
+      "priority": "low",
+      "area": "Credentials",
+      "title": "List relevant certifications",
+      "detail": "If you hold certifications or completed courses related to this role, add a short section for them.",
+      "id": "g0-r7"
+     }
+    ],
+    "resumeText": "Alex Morgan\nFull Stack Developer\nalex.morgan@example.com · +44 20 7946 0958 · London, UK · github.com/alexmorgan\n\nSummary\nFull stack developer with 5 years of experience building web applications with Python, React and PostgreSQL. I enjoy turning messy product requirements into reliable, well-tested software.\n\nExperience\nSenior Software Engineer, Brightwave Analytics — 2022 – Present\n- Built a Flask and React reporting platform used by 3,200 customers across 14 countries.\n- Cut average API response time by 45% by adding Redis caching and rewriting slow SQL queries.\n- Led a team of 4 engineers through a migration from a monolith to Docker-based services on AWS.\n- Introduced pytest and GitHub Actions, raising test coverage from 38% to 81%.\n\nSoftware Engineer, Northlane Digital — 2019 – 2022\n- Developed REST APIs in Python and Node.js for an e-commerce client processing $2M in monthly orders.\n- Designed a PostgreSQL schema for inventory and orders, supporting 120,000 SKUs.\n- Worked with designers in Figma to ship a React component library adopted by 6 product teams.\n- Mentored 2 junior developers and ran weekly code reviews.\n\nProjects\nResumeIQ — An NLP tool that compares resumes with job descriptions using spaCy and scikit-learn.\nOpen-source contributor to a TypeScript form validation library with 1,500 GitHub stars.\n\nEducation\nBSc Computer Science, University of Leeds — 2015 – 2019\n\nSkills\nPython, JavaScript, TypeScript, React, Flask, Node.js, PostgreSQL, Redis, Docker, AWS, Git, REST APIs, pytest, Agile, Communication",
+    "stats": {
+     "words": 236,
+     "quantifiedBullets": 10,
+     "yearsFound": 7,
+     "yearsRequired": 5
+    }
+   },
+   "plan": {
+    "summary": "Senior Full Stack Developer candidate with 7+ years of experience in Python, React, PostgreSQL and REST APIs. Focused on shipping reliable, measurable results for Lumen Health.",
+    "addSkills": [
+     {
+      "name": "Django",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "GraphQL",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "Kubernetes",
+      "category": "tool",
+      "importance": "required"
+     },
+     {
+      "name": "Stakeholder Management",
+      "category": "soft",
+      "importance": "required"
+     },
+     {
+      "name": "Terraform",
+      "category": "tool",
+      "importance": "preferred"
+     }
+    ],
+    "keywordGaps": [
+     "patient-facing",
+     "communicating",
+     "deployment",
+     "healthcare",
+     "automated",
+     "maintain",
+     "pipeline",
+     "practice"
+    ],
+    "bullets": []
+   },
+   "letters": {
+    "en|formal": "Dear Lumen Health hiring team,\n\nI am writing to apply for the Senior Full Stack Developer position at Lumen Health. My background aligns closely with the requirements of the role.\n\nI bring hands-on experience with Python, React, PostgreSQL, REST APIs, and Docker, which I have used to deliver production work.\n\nAcross 7+ years of professional experience, I have focused on clear communication and measurable results.\n\nI am also keen to deepen my work with Terraform.\n\nI admire your mission.\n\nThank you for your time and consideration. I would welcome the opportunity to discuss my application.\n\nKind regards,\nAlex Morgan",
+    "en|friendly": "Dear Lumen Health hiring team,\n\nI was excited to see the Senior Full Stack Developer opening at Lumen Health, and I think I could be a strong fit.\n\nI bring hands-on experience with Python, React, PostgreSQL, REST APIs, and Docker, which I have used to deliver production work.\n\nAcross 7+ years of professional experience, I have focused on clear communication and measurable results.\n\nI am also keen to deepen my work with Terraform.\n\nI admire your mission.\n\nThanks for reading. I would love to chat about how I can help the team.\n\nKind regards,\nAlex Morgan",
+    "es|formal": "Estimado equipo de selección de Lumen Health:\n\nMe dirijo a ustedes para postularme al puesto de Senior Full Stack Developer en Lumen Health. Mi trayectoria coincide con los requisitos de la vacante.\n\nTengo experiencia práctica con Python, React, PostgreSQL, REST APIs y Docker, que he aplicado en proyectos en producción.\n\nCon más de 7 años de experiencia profesional, me he centrado en comunicar con claridad y lograr resultados medibles.\n\nTambién tengo interés en profundizar en Terraform.\n\nI admire your mission.\n\nAgradezco su tiempo y consideración. Quedo a su disposición para comentar mi candidatura.\n\nAtentamente,\nAlex Morgan",
+    "es|friendly": "Estimado equipo de selección de Lumen Health:\n\nMe entusiasmó ver la vacante de Senior Full Stack Developer en Lumen Health y creo que encajo muy bien.\n\nTengo experiencia práctica con Python, React, PostgreSQL, REST APIs y Docker, que he aplicado en proyectos en producción.\n\nCon más de 7 años de experiencia profesional, me he centrado en comunicar con claridad y lograr resultados medibles.\n\nTambién tengo interés en profundizar en Terraform.\n\nI admire your mission.\n\nGracias por leerme. Me encantaría conversar sobre cómo puedo aportar al equipo.\n\nAtentamente,\nAlex Morgan",
+    "fr|formal": "Madame, Monsieur, équipe de recrutement de Lumen Health,\n\nJe vous écris pour postuler au poste de Senior Full Stack Developer chez Lumen Health. Mon parcours correspond aux exigences du poste.\n\nJ’ai une expérience concrète de Python, React, PostgreSQL, REST APIs et Docker, utilisée sur des projets en production.\n\nAvec plus de 7 ans d’expérience, je privilégie une communication claire et des résultats mesurables.\n\nJe souhaite également approfondir Terraform.\n\nI admire your mission.\n\nJe vous remercie de votre attention et reste à votre disposition pour un entretien.\n\nCordialement,\nAlex Morgan",
+    "fr|friendly": "Madame, Monsieur, équipe de recrutement de Lumen Health,\n\nJ’ai été ravi(e) de découvrir l’offre de Senior Full Stack Developer chez Lumen Health et je pense pouvoir y contribuer.\n\nJ’ai une expérience concrète de Python, React, PostgreSQL, REST APIs et Docker, utilisée sur des projets en production.\n\nAvec plus de 7 ans d’expérience, je privilégie une communication claire et des résultats mesurables.\n\nJe souhaite également approfondir Terraform.\n\nI admire your mission.\n\nMerci de m’avoir lu(e). Je serais ravi(e) d’échanger sur ma contribution à l’équipe.\n\nCordialement,\nAlex Morgan",
+    "de|formal": "Sehr geehrtes Lumen Health-Recruiting-Team,\n\nhiermit bewerbe ich mich auf die Position Senior Full Stack Developer bei Lumen Health. Mein Profil passt eng zu den Anforderungen der Stelle.\n\nIch bringe praktische Erfahrung mit Python, React, PostgreSQL, REST APIs und Docker mit und habe sie in produktiven Projekten eingesetzt.\n\nIn über 7 Jahren Berufserfahrung lag mein Fokus auf klarer Kommunikation und messbaren Ergebnissen.\n\nAußerdem möchte ich mein Wissen in Terraform vertiefen.\n\nI admire your mission.\n\nVielen Dank für Ihre Zeit. Über ein persönliches Gespräch freue ich mich sehr.\n\nMit freundlichen Grüßen,\nAlex Morgan",
+    "de|friendly": "Sehr geehrtes Lumen Health-Recruiting-Team,\n\nIch habe mich sehr über die Ausschreibung Senior Full Stack Developer bei Lumen Health gefreut und denke, dass ich gut passe.\n\nIch bringe praktische Erfahrung mit Python, React, PostgreSQL, REST APIs und Docker mit und habe sie in produktiven Projekten eingesetzt.\n\nIn über 7 Jahren Berufserfahrung lag mein Fokus auf klarer Kommunikation und messbaren Ergebnissen.\n\nAußerdem möchte ich mein Wissen in Terraform vertiefen.\n\nI admire your mission.\n\nDanke fürs Lesen. Ich freue mich auf ein Gespräch darüber, wie ich das Team unterstützen kann.\n\nMit freundlichen Grüßen,\nAlex Morgan"
+   },
+   "extra": "I admire your mission."
+  },
+  {
+   "analysis": {
+    "id": "g1",
+    "createdAt": "2026-12-06T07:31:03.000Z",
+    "resumeFileName": "r.pdf",
+    "job": {
+     "title": "Data Analyst",
+     "company": "Northwind Retail",
+     "description": "Northwind Retail is hiring a Data Analyst to turn sales and customer data into decisions.\n\nResponsibilities\n- Write SQL to analyse sales, inventory and customer behaviour.\n- Build dashboards in Tableau or Power BI for regional managers.\n- Design and evaluate A/B testing for pricing and promotions.\n- Present findings to stakeholders with clear communication and data visualization.\n\nRequirements\n- 2+ years of experience in an analytics role.\n- Strong SQL and Excel, and working knowledge of Python with Pandas.\n- Solid grounding in statistics.\n\nPreferred\n- Experience with Snowflake or BigQuery is a plus."
+    },
+    "overall": 34,
+    "breakdown": [
+     {
+      "key": "skills",
+      "label": "Skills compatibility",
+      "weight": 0.35,
+      "score": 25,
+      "note": "3 of 13 skills from the job appear in your resume."
+     },
+     {
+      "key": "semantic",
+      "label": "Content similarity",
+      "weight": 0.25,
+      "score": 10,
+      "note": "How closely the language of your resume follows the job description."
+     },
+     {
+      "key": "experience",
+      "label": "Experience relevance",
+      "weight": 0.2,
+      "score": 55,
+      "note": "About 7 years against 2+ requested. 18% of required skills are used in your roles."
+     },
+     {
+      "key": "keywords",
+      "label": "Keyword coverage",
+      "weight": 0.1,
+      "score": 25,
+      "note": "3 of 12 key terms from the job appear in your resume."
+     },
+     {
+      "key": "structure",
+      "label": "Resume structure",
+      "weight": 0.1,
+      "score": 91,
+      "note": "6 of 7 standard sections, 236 words, 10 quantified points."
+     }
+    ],
+    "skills": {
+     "matched": [
+      {
+       "name": "SQL",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Communication",
+       "category": "soft",
+       "importance": "required"
+      },
+      {
+       "name": "Python",
+       "category": "technical",
+       "importance": "required"
+      }
+     ],
+     "missing": [
+      {
+       "name": "Tableau",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "Power BI",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "A/B Testing",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Data Visualization",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Stakeholder Management",
+       "category": "soft",
+       "importance": "required"
+      },
+      {
+       "name": "Pandas",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Excel",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "Statistics",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Snowflake",
+       "category": "tool",
+       "importance": "preferred"
+      },
+      {
+       "name": "BigQuery",
+       "category": "tool",
+       "importance": "preferred"
+      }
+     ],
+     "additional": [
+      "JavaScript",
+      "TypeScript",
+      "React",
+      "Node.js",
+      "Flask",
+      "Scikit-learn",
+      "NLP",
+      "spaCy",
+      "PostgreSQL",
+      "Redis",
+      "REST APIs",
+      "Git",
+      "Docker",
+      "AWS",
+      "CI/CD",
+      "Figma",
+      "Unit Testing",
+      "Agile",
+      "Leadership"
+     ]
+    },
+    "keywords": [
+     {
+      "term": "customer",
+      "jobCount": 2,
+      "resumeCount": 1
+     },
+     {
+      "term": "sale",
+      "jobCount": 2,
+      "resumeCount": 0
+     },
+     {
+      "term": "behaviour",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "dashboard",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "inventory",
+      "jobCount": 1,
+      "resumeCount": 1
+     },
+     {
+      "term": "promotion",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "analytic",
+      "jobCount": 1,
+      "resumeCount": 1
+     },
+     {
+      "term": "decision",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "evaluate",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "regional",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "analyse",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "finding",
+      "jobCount": 1,
+      "resumeCount": 0
+     }
+    ],
+    "sections": [
+     {
+      "name": "Contact details",
+      "present": true
+     },
+     {
+      "name": "Professional summary",
+      "present": true
+     },
+     {
+      "name": "Work experience",
+      "present": true
+     },
+     {
+      "name": "Education",
+      "present": true
+     },
+     {
+      "name": "Skills",
+      "present": true
+     },
+     {
+      "name": "Projects",
+      "present": true
+     },
+     {
+      "name": "Certifications",
+      "present": false
+     }
+    ],
+    "strengths": [
+     "Experience meets the 2+ year requirement.",
+     "10 achievements are backed by numbers, which makes impact easy to judge.",
+     "All the sections recruiters expect are present and easy to find.",
+     "Brings extra skills the role doesn't ask for: JavaScript, TypeScript, React."
+    ],
+    "gaps": [
+     "Required skills not found: Tableau, Power BI, A/B Testing, Data Visualization, Stakeholder Management, Pandas, Excel, Statistics.",
+     "Key terms like \"sale\", \"behaviour\", \"dashboard\" are missing."
+    ],
+    "recommendations": [
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your Tableau experience",
+      "detail": "Tableau is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g1-r1"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your Power BI experience",
+      "detail": "Power BI is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g1-r2"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your A/B Testing experience",
+      "detail": "A/B Testing is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g1-r3"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your Data Visualization experience",
+      "detail": "Data Visualization is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g1-r4"
+     },
+     {
+      "priority": "medium",
+      "area": "Skills",
+      "title": "Mention Snowflake if you have used it",
+      "detail": "Snowflake is listed as a plus. A single line in a relevant project is enough to be recognised.",
+      "id": "g1-r5"
+     },
+     {
+      "priority": "medium",
+      "area": "Skills",
+      "title": "Mention BigQuery if you have used it",
+      "detail": "BigQuery is listed as a plus. A single line in a relevant project is enough to be recognised.",
+      "id": "g1-r6"
+     },
+     {
+      "priority": "medium",
+      "area": "Keywords",
+      "title": "Mirror the language of the job description",
+      "detail": "Terms like \"sale\", \"behaviour\", \"dashboard\", \"promotion\" appear in the job but not in your resume. Where they describe work you have done, use the same words.",
+      "id": "g1-r7"
+     },
+     {
+      "priority": "low",
+      "area": "Credentials",
+      "title": "List relevant certifications",
+      "detail": "If you hold certifications or completed courses related to this role, add a short section for them.",
+      "id": "g1-r8"
+     }
+    ],
+    "resumeText": "Alex Morgan\nFull Stack Developer\nalex.morgan@example.com · +44 20 7946 0958 · London, UK · github.com/alexmorgan\n\nSummary\nFull stack developer with 5 years of experience building web applications with Python, React and PostgreSQL. I enjoy turning messy product requirements into reliable, well-tested software.\n\nExperience\nSenior Software Engineer, Brightwave Analytics — 2022 – Present\n- Built a Flask and React reporting platform used by 3,200 customers across 14 countries.\n- Cut average API response time by 45% by adding Redis caching and rewriting slow SQL queries.\n- Led a team of 4 engineers through a migration from a monolith to Docker-based services on AWS.\n- Introduced pytest and GitHub Actions, raising test coverage from 38% to 81%.\n\nSoftware Engineer, Northlane Digital — 2019 – 2022\n- Developed REST APIs in Python and Node.js for an e-commerce client processing $2M in monthly orders.\n- Designed a PostgreSQL schema for inventory and orders, supporting 120,000 SKUs.\n- Worked with designers in Figma to ship a React component library adopted by 6 product teams.\n- Mentored 2 junior developers and ran weekly code reviews.\n\nProjects\nResumeIQ — An NLP tool that compares resumes with job descriptions using spaCy and scikit-learn.\nOpen-source contributor to a TypeScript form validation library with 1,500 GitHub stars.\n\nEducation\nBSc Computer Science, University of Leeds — 2015 – 2019\n\nSkills\nPython, JavaScript, TypeScript, React, Flask, Node.js, PostgreSQL, Redis, Docker, AWS, Git, REST APIs, pytest, Agile, Communication",
+    "stats": {
+     "words": 236,
+     "quantifiedBullets": 10,
+     "yearsFound": 7,
+     "yearsRequired": 2
+    }
+   },
+   "plan": {
+    "summary": "Data Analyst candidate with 7+ years of experience in SQL, Communication and Python. Focused on shipping reliable, measurable results for Northwind Retail.",
+    "addSkills": [
+     {
+      "name": "Tableau",
+      "category": "tool",
+      "importance": "required"
+     },
+     {
+      "name": "Power BI",
+      "category": "tool",
+      "importance": "required"
+     },
+     {
+      "name": "A/B Testing",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "Data Visualization",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "Stakeholder Management",
+      "category": "soft",
+      "importance": "required"
+     },
+     {
+      "name": "Pandas",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "Excel",
+      "category": "tool",
+      "importance": "required"
+     },
+     {
+      "name": "Statistics",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "Snowflake",
+      "category": "tool",
+      "importance": "preferred"
+     },
+     {
+      "name": "BigQuery",
+      "category": "tool",
+      "importance": "preferred"
+     }
+    ],
+    "keywordGaps": [
+     "sale",
+     "behaviour",
+     "dashboard",
+     "promotion",
+     "decision",
+     "evaluate",
+     "regional",
+     "analyse",
+     "finding"
+    ],
+    "bullets": []
+   },
+   "letters": {
+    "en|formal": "Dear Northwind Retail hiring team,\n\nI am writing to apply for the Data Analyst position at Northwind Retail. My background aligns closely with the requirements of the role.\n\nI bring hands-on experience with SQL, Communication, and Python, which I have used to deliver production work.\n\nAcross 7+ years of professional experience, I have focused on clear communication and measurable results.\n\nI am also keen to deepen my work with Snowflake and BigQuery.\n\nThank you for your time and consideration. I would welcome the opportunity to discuss my application.\n\nKind regards,\nAlex Morgan",
+    "en|friendly": "Dear Northwind Retail hiring team,\n\nI was excited to see the Data Analyst opening at Northwind Retail, and I think I could be a strong fit.\n\nI bring hands-on experience with SQL, Communication, and Python, which I have used to deliver production work.\n\nAcross 7+ years of professional experience, I have focused on clear communication and measurable results.\n\nI am also keen to deepen my work with Snowflake and BigQuery.\n\nThanks for reading. I would love to chat about how I can help the team.\n\nKind regards,\nAlex Morgan",
+    "es|formal": "Estimado equipo de selección de Northwind Retail:\n\nMe dirijo a ustedes para postularme al puesto de Data Analyst en Northwind Retail. Mi trayectoria coincide con los requisitos de la vacante.\n\nTengo experiencia práctica con SQL, Communication y Python, que he aplicado en proyectos en producción.\n\nCon más de 7 años de experiencia profesional, me he centrado en comunicar con claridad y lograr resultados medibles.\n\nTambién tengo interés en profundizar en Snowflake y BigQuery.\n\nAgradezco su tiempo y consideración. Quedo a su disposición para comentar mi candidatura.\n\nAtentamente,\nAlex Morgan",
+    "es|friendly": "Estimado equipo de selección de Northwind Retail:\n\nMe entusiasmó ver la vacante de Data Analyst en Northwind Retail y creo que encajo muy bien.\n\nTengo experiencia práctica con SQL, Communication y Python, que he aplicado en proyectos en producción.\n\nCon más de 7 años de experiencia profesional, me he centrado en comunicar con claridad y lograr resultados medibles.\n\nTambién tengo interés en profundizar en Snowflake y BigQuery.\n\nGracias por leerme. Me encantaría conversar sobre cómo puedo aportar al equipo.\n\nAtentamente,\nAlex Morgan",
+    "fr|formal": "Madame, Monsieur, équipe de recrutement de Northwind Retail,\n\nJe vous écris pour postuler au poste de Data Analyst chez Northwind Retail. Mon parcours correspond aux exigences du poste.\n\nJ’ai une expérience concrète de SQL, Communication et Python, utilisée sur des projets en production.\n\nAvec plus de 7 ans d’expérience, je privilégie une communication claire et des résultats mesurables.\n\nJe souhaite également approfondir Snowflake et BigQuery.\n\nJe vous remercie de votre attention et reste à votre disposition pour un entretien.\n\nCordialement,\nAlex Morgan",
+    "fr|friendly": "Madame, Monsieur, équipe de recrutement de Northwind Retail,\n\nJ’ai été ravi(e) de découvrir l’offre de Data Analyst chez Northwind Retail et je pense pouvoir y contribuer.\n\nJ’ai une expérience concrète de SQL, Communication et Python, utilisée sur des projets en production.\n\nAvec plus de 7 ans d’expérience, je privilégie une communication claire et des résultats mesurables.\n\nJe souhaite également approfondir Snowflake et BigQuery.\n\nMerci de m’avoir lu(e). Je serais ravi(e) d’échanger sur ma contribution à l’équipe.\n\nCordialement,\nAlex Morgan",
+    "de|formal": "Sehr geehrtes Northwind Retail-Recruiting-Team,\n\nhiermit bewerbe ich mich auf die Position Data Analyst bei Northwind Retail. Mein Profil passt eng zu den Anforderungen der Stelle.\n\nIch bringe praktische Erfahrung mit SQL, Communication und Python mit und habe sie in produktiven Projekten eingesetzt.\n\nIn über 7 Jahren Berufserfahrung lag mein Fokus auf klarer Kommunikation und messbaren Ergebnissen.\n\nAußerdem möchte ich mein Wissen in Snowflake und BigQuery vertiefen.\n\nVielen Dank für Ihre Zeit. Über ein persönliches Gespräch freue ich mich sehr.\n\nMit freundlichen Grüßen,\nAlex Morgan",
+    "de|friendly": "Sehr geehrtes Northwind Retail-Recruiting-Team,\n\nIch habe mich sehr über die Ausschreibung Data Analyst bei Northwind Retail gefreut und denke, dass ich gut passe.\n\nIch bringe praktische Erfahrung mit SQL, Communication und Python mit und habe sie in produktiven Projekten eingesetzt.\n\nIn über 7 Jahren Berufserfahrung lag mein Fokus auf klarer Kommunikation und messbaren Ergebnissen.\n\nAußerdem möchte ich mein Wissen in Snowflake und BigQuery vertiefen.\n\nDanke fürs Lesen. Ich freue mich auf ein Gespräch darüber, wie ich das Team unterstützen kann.\n\nMit freundlichen Grüßen,\nAlex Morgan"
+   },
+   "extra": ""
+  },
+  {
+   "analysis": {
+    "id": "g2",
+    "createdAt": "2026-12-06T07:31:03.000Z",
+    "resumeFileName": "r.pdf",
+    "job": {
+     "title": "Machine Learning Engineer, NLP",
+     "company": "Parsec AI",
+     "description": "Parsec AI builds language models for legal documents. We need a Machine Learning Engineer focused on NLP.\n\nYou will\n- Train and evaluate NLP models with PyTorch and spaCy.\n- Build data pipelines and ETL jobs in Python.\n- Serve models behind FastAPI services on GCP with Docker.\n- Collaborate with researchers and product teams in a cross-functional setting.\n\nYou have\n- 3+ years of experience in machine learning or deep learning.\n- Strong Python, NumPy, Pandas and Scikit-learn skills.\n- Experience shipping models to production.\n\nNice to have\n- Experience with Kubernetes or TensorFlow is a plus."
+    },
+    "overall": 37,
+    "breakdown": [
+     {
+      "key": "skills",
+      "label": "Skills compatibility",
+      "weight": 0.35,
+      "score": 33,
+      "note": "5 of 16 skills from the job appear in your resume."
+     },
+     {
+      "key": "semantic",
+      "label": "Content similarity",
+      "weight": 0.25,
+      "score": 16,
+      "note": "How closely the language of your resume follows the job description."
+     },
+     {
+      "key": "experience",
+      "label": "Experience relevance",
+      "weight": 0.2,
+      "score": 53,
+      "note": "About 7 years against 3+ requested. 14% of required skills are used in your roles."
+     },
+     {
+      "key": "keywords",
+      "label": "Keyword coverage",
+      "weight": 0.1,
+      "score": 17,
+      "note": "2 of 12 key terms from the job appear in your resume."
+     },
+     {
+      "key": "structure",
+      "label": "Resume structure",
+      "weight": 0.1,
+      "score": 91,
+      "note": "6 of 7 standard sections, 236 words, 10 quantified points."
+     }
+    ],
+    "skills": {
+     "matched": [
+      {
+       "name": "NLP",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "spaCy",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Python",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Docker",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "Scikit-learn",
+       "category": "technical",
+       "importance": "required"
+      }
+     ],
+     "missing": [
+      {
+       "name": "Machine Learning",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "PyTorch",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "ETL",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "FastAPI",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "GCP",
+       "category": "tool",
+       "importance": "required"
+      },
+      {
+       "name": "Collaboration",
+       "category": "soft",
+       "importance": "required"
+      },
+      {
+       "name": "Deep Learning",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "Pandas",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "NumPy",
+       "category": "technical",
+       "importance": "required"
+      },
+      {
+       "name": "TensorFlow",
+       "category": "technical",
+       "importance": "preferred"
+      },
+      {
+       "name": "Kubernetes",
+       "category": "tool",
+       "importance": "preferred"
+      }
+     ],
+     "additional": [
+      "JavaScript",
+      "TypeScript",
+      "SQL",
+      "React",
+      "Node.js",
+      "Flask",
+      "PostgreSQL",
+      "Redis",
+      "REST APIs",
+      "Git",
+      "AWS",
+      "CI/CD",
+      "Figma",
+      "Unit Testing",
+      "Agile",
+      "Communication",
+      "Leadership"
+     ]
+    },
+    "keywords": [
+     {
+      "term": "model",
+      "jobCount": 4,
+      "resumeCount": 0
+     },
+     {
+      "term": "cross-functional",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "collaborate",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "production",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "researcher",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "document",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "evaluate",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "language",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "pipeline",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "shipping",
+      "jobCount": 1,
+      "resumeCount": 0
+     },
+     {
+      "term": "product",
+      "jobCount": 1,
+      "resumeCount": 2
+     },
+     {
+      "term": "service",
+      "jobCount": 1,
+      "resumeCount": 1
+     }
+    ],
+    "sections": [
+     {
+      "name": "Contact details",
+      "present": true
+     },
+     {
+      "name": "Professional summary",
+      "present": true
+     },
+     {
+      "name": "Work experience",
+      "present": true
+     },
+     {
+      "name": "Education",
+      "present": true
+     },
+     {
+      "name": "Skills",
+      "present": true
+     },
+     {
+      "name": "Projects",
+      "present": true
+     },
+     {
+      "name": "Certifications",
+      "present": false
+     }
+    ],
+    "strengths": [
+     "Experience meets the 3+ year requirement.",
+     "10 achievements are backed by numbers, which makes impact easy to judge.",
+     "All the sections recruiters expect are present and easy to find.",
+     "Brings extra skills the role doesn't ask for: JavaScript, TypeScript, SQL."
+    ],
+    "gaps": [
+     "Required skills not found: Machine Learning, PyTorch, ETL, FastAPI, GCP, Collaboration, Deep Learning, Pandas, NumPy.",
+     "Key terms like \"model\", \"cross-functional\", \"collaborate\" are missing."
+    ],
+    "recommendations": [
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your Machine Learning experience",
+      "detail": "Machine Learning is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g2-r1"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your PyTorch experience",
+      "detail": "PyTorch is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g2-r2"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your ETL experience",
+      "detail": "ETL is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g2-r3"
+     },
+     {
+      "priority": "high",
+      "area": "Skills",
+      "title": "Show your FastAPI experience",
+      "detail": "FastAPI is a requirement for this role and does not appear in your resume. If you have used it, name it in a project or role and describe what you built with it. If you have not, consider a small project or course before applying.",
+      "id": "g2-r4"
+     },
+     {
+      "priority": "medium",
+      "area": "Skills",
+      "title": "Mention TensorFlow if you have used it",
+      "detail": "TensorFlow is listed as a plus. A single line in a relevant project is enough to be recognised.",
+      "id": "g2-r5"
+     },
+     {
+      "priority": "medium",
+      "area": "Skills",
+      "title": "Mention Kubernetes if you have used it",
+      "detail": "Kubernetes is listed as a plus. A single line in a relevant project is enough to be recognised.",
+      "id": "g2-r6"
+     },
+     {
+      "priority": "medium",
+      "area": "Keywords",
+      "title": "Mirror the language of the job description",
+      "detail": "Terms like \"model\", \"cross-functional\", \"collaborate\", \"production\" appear in the job but not in your resume. Where they describe work you have done, use the same words.",
+      "id": "g2-r7"
+     },
+     {
+      "priority": "low",
+      "area": "Credentials",
+      "title": "List relevant certifications",
+      "detail": "If you hold certifications or completed courses related to this role, add a short section for them.",
+      "id": "g2-r8"
+     }
+    ],
+    "resumeText": "Alex Morgan\nFull Stack Developer\nalex.morgan@example.com · +44 20 7946 0958 · London, UK · github.com/alexmorgan\n\nSummary\nFull stack developer with 5 years of experience building web applications with Python, React and PostgreSQL. I enjoy turning messy product requirements into reliable, well-tested software.\n\nExperience\nSenior Software Engineer, Brightwave Analytics — 2022 – Present\n- Built a Flask and React reporting platform used by 3,200 customers across 14 countries.\n- Cut average API response time by 45% by adding Redis caching and rewriting slow SQL queries.\n- Led a team of 4 engineers through a migration from a monolith to Docker-based services on AWS.\n- Introduced pytest and GitHub Actions, raising test coverage from 38% to 81%.\n\nSoftware Engineer, Northlane Digital — 2019 – 2022\n- Developed REST APIs in Python and Node.js for an e-commerce client processing $2M in monthly orders.\n- Designed a PostgreSQL schema for inventory and orders, supporting 120,000 SKUs.\n- Worked with designers in Figma to ship a React component library adopted by 6 product teams.\n- Mentored 2 junior developers and ran weekly code reviews.\n\nProjects\nResumeIQ — An NLP tool that compares resumes with job descriptions using spaCy and scikit-learn.\nOpen-source contributor to a TypeScript form validation library with 1,500 GitHub stars.\n\nEducation\nBSc Computer Science, University of Leeds — 2015 – 2019\n\nSkills\nPython, JavaScript, TypeScript, React, Flask, Node.js, PostgreSQL, Redis, Docker, AWS, Git, REST APIs, pytest, Agile, Communication",
+    "stats": {
+     "words": 236,
+     "quantifiedBullets": 10,
+     "yearsFound": 7,
+     "yearsRequired": 3
+    }
+   },
+   "plan": {
+    "summary": "Machine Learning Engineer, NLP candidate with 7+ years of experience in NLP, spaCy, Python and Docker. Focused on shipping reliable, measurable results for Parsec AI.",
+    "addSkills": [
+     {
+      "name": "Machine Learning",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "PyTorch",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "ETL",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "FastAPI",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "GCP",
+      "category": "tool",
+      "importance": "required"
+     },
+     {
+      "name": "Collaboration",
+      "category": "soft",
+      "importance": "required"
+     },
+     {
+      "name": "Deep Learning",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "Pandas",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "NumPy",
+      "category": "technical",
+      "importance": "required"
+     },
+     {
+      "name": "TensorFlow",
+      "category": "technical",
+      "importance": "preferred"
+     },
+     {
+      "name": "Kubernetes",
+      "category": "tool",
+      "importance": "preferred"
+     }
+    ],
+    "keywordGaps": [
+     "model",
+     "cross-functional",
+     "collaborate",
+     "production",
+     "researcher",
+     "document",
+     "evaluate",
+     "language",
+     "pipeline",
+     "shipping"
+    ],
+    "bullets": []
+   },
+   "letters": {
+    "en|formal": "Dear Parsec AI hiring team,\n\nI am writing to apply for the Machine Learning Engineer, NLP position at Parsec AI. My background aligns closely with the requirements of the role.\n\nI bring hands-on experience with NLP, spaCy, Python, Docker, and Scikit-learn, which I have used to deliver production work.\n\nAcross 7+ years of professional experience, I have focused on clear communication and measurable results.\n\nI am also keen to deepen my work with TensorFlow and Kubernetes.\n\nThank you for your time and consideration. I would welcome the opportunity to discuss my application.\n\nKind regards,\nAlex Morgan",
+    "en|friendly": "Dear Parsec AI hiring team,\n\nI was excited to see the Machine Learning Engineer, NLP opening at Parsec AI, and I think I could be a strong fit.\n\nI bring hands-on experience with NLP, spaCy, Python, Docker, and Scikit-learn, which I have used to deliver production work.\n\nAcross 7+ years of professional experience, I have focused on clear communication and measurable results.\n\nI am also keen to deepen my work with TensorFlow and Kubernetes.\n\nThanks for reading. I would love to chat about how I can help the team.\n\nKind regards,\nAlex Morgan",
+    "es|formal": "Estimado equipo de selección de Parsec AI:\n\nMe dirijo a ustedes para postularme al puesto de Machine Learning Engineer, NLP en Parsec AI. Mi trayectoria coincide con los requisitos de la vacante.\n\nTengo experiencia práctica con NLP, spaCy, Python, Docker y Scikit-learn, que he aplicado en proyectos en producción.\n\nCon más de 7 años de experiencia profesional, me he centrado en comunicar con claridad y lograr resultados medibles.\n\nTambién tengo interés en profundizar en TensorFlow y Kubernetes.\n\nAgradezco su tiempo y consideración. Quedo a su disposición para comentar mi candidatura.\n\nAtentamente,\nAlex Morgan",
+    "es|friendly": "Estimado equipo de selección de Parsec AI:\n\nMe entusiasmó ver la vacante de Machine Learning Engineer, NLP en Parsec AI y creo que encajo muy bien.\n\nTengo experiencia práctica con NLP, spaCy, Python, Docker y Scikit-learn, que he aplicado en proyectos en producción.\n\nCon más de 7 años de experiencia profesional, me he centrado en comunicar con claridad y lograr resultados medibles.\n\nTambién tengo interés en profundizar en TensorFlow y Kubernetes.\n\nGracias por leerme. Me encantaría conversar sobre cómo puedo aportar al equipo.\n\nAtentamente,\nAlex Morgan",
+    "fr|formal": "Madame, Monsieur, équipe de recrutement de Parsec AI,\n\nJe vous écris pour postuler au poste de Machine Learning Engineer, NLP chez Parsec AI. Mon parcours correspond aux exigences du poste.\n\nJ’ai une expérience concrète de NLP, spaCy, Python, Docker et Scikit-learn, utilisée sur des projets en production.\n\nAvec plus de 7 ans d’expérience, je privilégie une communication claire et des résultats mesurables.\n\nJe souhaite également approfondir TensorFlow et Kubernetes.\n\nJe vous remercie de votre attention et reste à votre disposition pour un entretien.\n\nCordialement,\nAlex Morgan",
+    "fr|friendly": "Madame, Monsieur, équipe de recrutement de Parsec AI,\n\nJ’ai été ravi(e) de découvrir l’offre de Machine Learning Engineer, NLP chez Parsec AI et je pense pouvoir y contribuer.\n\nJ’ai une expérience concrète de NLP, spaCy, Python, Docker et Scikit-learn, utilisée sur des projets en production.\n\nAvec plus de 7 ans d’expérience, je privilégie une communication claire et des résultats mesurables.\n\nJe souhaite également approfondir TensorFlow et Kubernetes.\n\nMerci de m’avoir lu(e). Je serais ravi(e) d’échanger sur ma contribution à l’équipe.\n\nCordialement,\nAlex Morgan",
+    "de|formal": "Sehr geehrtes Parsec AI-Recruiting-Team,\n\nhiermit bewerbe ich mich auf die Position Machine Learning Engineer, NLP bei Parsec AI. Mein Profil passt eng zu den Anforderungen der Stelle.\n\nIch bringe praktische Erfahrung mit NLP, spaCy, Python, Docker und Scikit-learn mit und habe sie in produktiven Projekten eingesetzt.\n\nIn über 7 Jahren Berufserfahrung lag mein Fokus auf klarer Kommunikation und messbaren Ergebnissen.\n\nAußerdem möchte ich mein Wissen in TensorFlow und Kubernetes vertiefen.\n\nVielen Dank für Ihre Zeit. Über ein persönliches Gespräch freue ich mich sehr.\n\nMit freundlichen Grüßen,\nAlex Morgan",
+    "de|friendly": "Sehr geehrtes Parsec AI-Recruiting-Team,\n\nIch habe mich sehr über die Ausschreibung Machine Learning Engineer, NLP bei Parsec AI gefreut und denke, dass ich gut passe.\n\nIch bringe praktische Erfahrung mit NLP, spaCy, Python, Docker und Scikit-learn mit und habe sie in produktiven Projekten eingesetzt.\n\nIn über 7 Jahren Berufserfahrung lag mein Fokus auf klarer Kommunikation und messbaren Ergebnissen.\n\nAußerdem möchte ich mein Wissen in TensorFlow und Kubernetes vertiefen.\n\nDanke fürs Lesen. Ich freue mich auf ein Gespräch darüber, wie ich das Team unterstützen kann.\n\nMit freundlichen Grüßen,\nAlex Morgan"
+   },
+   "extra": ""
+  }
+ ],
+ "bullets": [
+  [
+   "Responsible for the customer dashboard built with React",
+   "Led the customer dashboard built with React, [result: e.g. cut load time by 30%]"
+  ],
+  [
+   "Worked on CI pipelines with Docker",
+   "Delivered CI pipelines with Docker, [result: e.g. cut load time by 30%]"
+  ],
+  [
+   "helped to onboard new engineers",
+   "Supported onboard new engineers, [result: e.g. cut load time by 30%]"
+  ],
+  [
+   "Built REST APIs serving 120k requests a day",
+   "Built REST APIs serving 120k requests a day"
+  ],
+  [
+   "- Involved in migration to AWS.",
+   "Contributed to migration to AWS, [result: e.g. cut load time by 30%]"
+  ],
+  [
+   "Tasked with reviewing pull requests",
+   "Owned reviewing pull requests, [result: e.g. cut load time by 30%]"
+  ],
+  [
+   "Duties included on-call support",
+   "Handled on-call support, [result: e.g. cut load time by 30%]"
+  ]
+ ],
+ "summaries": [
+  [
+   {
+    "title": "Full Stack Developer",
+    "skills": "Python, JavaScript, TypeScript, React, Flask, PostgreSQL, Docker, AWS, Git",
+    "company": "Northwind Labs"
+   },
+   "Full Stack Developer with hands-on experience in Python, JavaScript, TypeScript, and React, most recently at Northwind Labs. Known for clear communication and delivering measurable results."
+  ],
+  [
+   {
+    "title": "",
+    "skills": "",
+    "company": null
+   },
+   "Professional with hands-on experience in their core stack. Known for clear communication and delivering measurable results."
+  ],
+  [
+   {
+    "title": "Engineer",
+    "skills": "Python, Go",
+    "company": "Northwind Labs"
+   },
+   "Engineer with hands-on experience in Python and Go, most recently at Northwind Labs. Known for clear communication and delivering measurable results."
+  ],
+  [
+   {
+    "title": "Full Stack Developer",
+    "skills": "Python, Go, SQL, Docker, AWS",
+    "company": "Northwind Labs"
+   },
+   "Full Stack Developer with hands-on experience in Python, Go, SQL, and Docker, most recently at Northwind Labs. Known for clear communication and delivering measurable results."
+  ]
+ ],
+ "weights": {
+  "skills": 0.35,
+  "semantic": 0.25,
+  "experience": 0.2,
+  "keywords": 0.1,
+  "structure": 0.1
+ }
+}

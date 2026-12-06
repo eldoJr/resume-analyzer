@@ -1,0 +1,3947 @@
+{
+ "today": "2026-06-01",
+ "analyses": {
+  "0|junior": {
+   "overall": 27,
+   "scores": {
+    "skills": 28,
+    "semantic": 32,
+    "experience": 17,
+    "keywords": 17,
+    "structure": 76
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ],
+    [
+     "React",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ],
+    [
+     "Git",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "Django",
+    "PostgreSQL",
+    "REST APIs",
+    "GraphQL",
+    "Kubernetes",
+    "AWS",
+    "CI/CD",
+    "Agile",
+    "Stakeholder Management",
+    "TypeScript",
+    "Terraform"
+   ],
+   "keywords": [
+    [
+     "product",
+     0
+    ],
+    [
+     "deploy",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "services",
+     0
+    ],
+    [
+     "communicating",
+     1
+    ],
+    [
+     "healthcare",
+     0
+    ],
+    [
+     "maintain",
+     0
+    ],
+    [
+     "automated",
+     0
+    ],
+    [
+     "patient",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "software",
+     1
+    ],
+    [
+     "features",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 105,
+    "quantifiedBullets": 2,
+    "yearsFound": 1.1,
+    "yearsRequired": 5
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Django experience"
+    ],
+    [
+     "high",
+     "Show your PostgreSQL experience"
+    ],
+    [
+     "high",
+     "Show your REST APIs experience"
+    ],
+    [
+     "high",
+     "Show your GraphQL experience"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Mention Terraform if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "0|keyword_stuffed": {
+   "overall": 26,
+   "scores": {
+    "skills": 37,
+    "semantic": 48,
+    "experience": 0,
+    "keywords": 8,
+    "structure": 71
+   },
+   "matched": [
+    [
+     "Python",
+     "listed"
+    ],
+    [
+     "React",
+     "listed"
+    ],
+    [
+     "Django",
+     "listed"
+    ],
+    [
+     "PostgreSQL",
+     "listed"
+    ],
+    [
+     "REST APIs",
+     "listed"
+    ],
+    [
+     "GraphQL",
+     "listed"
+    ],
+    [
+     "Docker",
+     "listed"
+    ],
+    [
+     "Kubernetes",
+     "listed"
+    ],
+    [
+     "AWS",
+     "listed"
+    ],
+    [
+     "CI/CD",
+     "listed"
+    ],
+    [
+     "Agile",
+     "listed"
+    ],
+    [
+     "Stakeholder Management",
+     "listed"
+    ],
+    [
+     "TypeScript",
+     "listed"
+    ],
+    [
+     "Terraform",
+     "listed"
+    ]
+   ],
+   "missing": [
+    "Git"
+   ],
+   "keywords": [
+    [
+     "product",
+     0
+    ],
+    [
+     "deploy",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "services",
+     0
+    ],
+    [
+     "communicating",
+     1
+    ],
+    [
+     "healthcare",
+     0
+    ],
+    [
+     "maintain",
+     0
+    ],
+    [
+     "automated",
+     0
+    ],
+    [
+     "patient",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "software",
+     0
+    ],
+    [
+     "features",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 61,
+    "quantifiedBullets": 1,
+    "yearsFound": 5.8,
+    "yearsRequired": 5
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Git experience"
+    ],
+    [
+     "high",
+     "Prove Python in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Prove React in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Prove Django in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "0|pretty_irrelevant": {
+   "overall": 10,
+   "scores": {
+    "skills": 6,
+    "semantic": 10,
+    "experience": 0,
+    "keywords": 17,
+    "structure": 92
+   },
+   "matched": [
+    [
+     "Agile",
+     "listed"
+    ],
+    [
+     "Stakeholder Management",
+     "listed"
+    ]
+   ],
+   "missing": [
+    "Python",
+    "React",
+    "Django",
+    "PostgreSQL",
+    "REST APIs",
+    "GraphQL",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "CI/CD",
+    "TypeScript",
+    "Git",
+    "Terraform"
+   ],
+   "keywords": [
+    [
+     "product",
+     1
+    ],
+    [
+     "deploy",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "services",
+     0
+    ],
+    [
+     "communicating",
+     1
+    ],
+    [
+     "healthcare",
+     0
+    ],
+    [
+     "maintain",
+     0
+    ],
+    [
+     "automated",
+     0
+    ],
+    [
+     "patient",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "software",
+     0
+    ],
+    [
+     "features",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 164,
+    "quantifiedBullets": 5,
+    "yearsFound": 12.0,
+    "yearsRequired": 5
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Python experience"
+    ],
+    [
+     "high",
+     "Show your React experience"
+    ],
+    [
+     "high",
+     "Show your Django experience"
+    ],
+    [
+     "high",
+     "Show your PostgreSQL experience"
+    ],
+    [
+     "high",
+     "Prove Agile in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Prove Stakeholder Management in a bullet, not just a list"
+    ],
+    [
+     "medium",
+     "Mention Terraform if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ]
+   ]
+  },
+  "0|relevant_messy": {
+   "overall": 63,
+   "scores": {
+    "skills": 72,
+    "semantic": 62,
+    "experience": 71,
+    "keywords": 25,
+    "structure": 28
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ],
+    [
+     "React",
+     "demonstrated"
+    ],
+    [
+     "Django",
+     "demonstrated"
+    ],
+    [
+     "PostgreSQL",
+     "demonstrated"
+    ],
+    [
+     "REST APIs",
+     "demonstrated"
+    ],
+    [
+     "GraphQL",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ],
+    [
+     "Kubernetes",
+     "demonstrated"
+    ],
+    [
+     "AWS",
+     "demonstrated"
+    ],
+    [
+     "Stakeholder Management",
+     "demonstrated"
+    ],
+    [
+     "Terraform",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "CI/CD",
+    "Agile",
+    "TypeScript",
+    "Git"
+   ],
+   "keywords": [
+    [
+     "product",
+     0
+    ],
+    [
+     "deploy",
+     1
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "services",
+     3
+    ],
+    [
+     "communicating",
+     0
+    ],
+    [
+     "healthcare",
+     0
+    ],
+    [
+     "maintain",
+     0
+    ],
+    [
+     "automated",
+     0
+    ],
+    [
+     "patient",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "software",
+     1
+    ],
+    [
+     "features",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 105,
+    "quantifiedBullets": 2,
+    "yearsFound": 10.3,
+    "yearsRequired": 5
+   },
+   "recs": [
+    [
+     "high",
+     "Show your CI/CD experience"
+    ],
+    [
+     "high",
+     "Show your Agile experience"
+    ],
+    [
+     "high",
+     "Show your TypeScript experience"
+    ],
+    [
+     "high",
+     "Show your Git experience"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Open with a short professional summary"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "0|senior_gaps": {
+   "overall": 31,
+   "scores": {
+    "skills": 30,
+    "semantic": 18,
+    "experience": 29,
+    "keywords": 25,
+    "structure": 92
+   },
+   "matched": [
+    [
+     "REST APIs",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ],
+    [
+     "AWS",
+     "demonstrated"
+    ],
+    [
+     "CI/CD",
+     "demonstrated"
+    ],
+    [
+     "Agile",
+     "listed"
+    ]
+   ],
+   "missing": [
+    "Python",
+    "React",
+    "Django",
+    "PostgreSQL",
+    "GraphQL",
+    "Kubernetes",
+    "Stakeholder Management",
+    "TypeScript",
+    "Git",
+    "Terraform"
+   ],
+   "keywords": [
+    [
+     "product",
+     0
+    ],
+    [
+     "deploy",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "services",
+     1
+    ],
+    [
+     "communicating",
+     0
+    ],
+    [
+     "healthcare",
+     0
+    ],
+    [
+     "maintain",
+     0
+    ],
+    [
+     "automated",
+     0
+    ],
+    [
+     "patient",
+     0
+    ],
+    [
+     "pipelines",
+     1
+    ],
+    [
+     "software",
+     2
+    ],
+    [
+     "features",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 138,
+    "quantifiedBullets": 4,
+    "yearsFound": 13.9,
+    "yearsRequired": 5
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Python experience"
+    ],
+    [
+     "high",
+     "Show your React experience"
+    ],
+    [
+     "high",
+     "Show your Django experience"
+    ],
+    [
+     "high",
+     "Show your PostgreSQL experience"
+    ],
+    [
+     "high",
+     "Prove Agile in a bullet, not just a list"
+    ],
+    [
+     "medium",
+     "Mention Terraform if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ]
+   ]
+  },
+  "0|strong": {
+   "overall": 91,
+   "scores": {
+    "skills": 93,
+    "semantic": 93,
+    "experience": 93,
+    "keywords": 67,
+    "structure": 100
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ],
+    [
+     "React",
+     "demonstrated"
+    ],
+    [
+     "Django",
+     "demonstrated"
+    ],
+    [
+     "PostgreSQL",
+     "demonstrated"
+    ],
+    [
+     "REST APIs",
+     "demonstrated"
+    ],
+    [
+     "GraphQL",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ],
+    [
+     "Kubernetes",
+     "demonstrated"
+    ],
+    [
+     "AWS",
+     "demonstrated"
+    ],
+    [
+     "CI/CD",
+     "demonstrated"
+    ],
+    [
+     "Stakeholder Management",
+     "demonstrated"
+    ],
+    [
+     "TypeScript",
+     "demonstrated"
+    ],
+    [
+     "Git",
+     "demonstrated"
+    ],
+    [
+     "Terraform",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "Agile"
+   ],
+   "keywords": [
+    [
+     "product",
+     1
+    ],
+    [
+     "deploy",
+     1
+    ],
+    [
+     "design",
+     1
+    ],
+    [
+     "services",
+     2
+    ],
+    [
+     "communicating",
+     1
+    ],
+    [
+     "healthcare",
+     0
+    ],
+    [
+     "maintain",
+     0
+    ],
+    [
+     "automated",
+     0
+    ],
+    [
+     "patient",
+     2
+    ],
+    [
+     "pipelines",
+     1
+    ],
+    [
+     "software",
+     2
+    ],
+    [
+     "features",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 204,
+    "quantifiedBullets": 7,
+    "yearsFound": 9.1,
+    "yearsRequired": 5
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Agile experience"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ]
+   ]
+  },
+  "0|tiny": {
+   "overall": 7,
+   "scores": {
+    "skills": 7,
+    "semantic": 13,
+    "experience": 5,
+    "keywords": 0,
+    "structure": 18
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "React",
+    "Django",
+    "PostgreSQL",
+    "REST APIs",
+    "GraphQL",
+    "Docker",
+    "Kubernetes",
+    "AWS",
+    "CI/CD",
+    "Agile",
+    "Stakeholder Management",
+    "TypeScript",
+    "Git",
+    "Terraform"
+   ],
+   "keywords": [
+    [
+     "product",
+     0
+    ],
+    [
+     "deploy",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "services",
+     0
+    ],
+    [
+     "communicating",
+     0
+    ],
+    [
+     "healthcare",
+     0
+    ],
+    [
+     "maintain",
+     0
+    ],
+    [
+     "automated",
+     0
+    ],
+    [
+     "patient",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "software",
+     0
+    ],
+    [
+     "features",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 7,
+    "quantifiedBullets": 0,
+    "yearsFound": null,
+    "yearsRequired": 5
+   },
+   "recs": [
+    [
+     "high",
+     "Show your React experience"
+    ],
+    [
+     "high",
+     "Show your Django experience"
+    ],
+    [
+     "high",
+     "Show your PostgreSQL experience"
+    ],
+    [
+     "high",
+     "Show your REST APIs experience"
+    ],
+    [
+     "medium",
+     "Open with a short professional summary"
+    ],
+    [
+     "medium",
+     "Mention Terraform if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Add dates to your roles"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "0|sample": {
+   "overall": 65,
+   "scores": {
+    "skills": 65,
+    "semantic": 69,
+    "experience": 64,
+    "keywords": 42,
+    "structure": 100
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ],
+    [
+     "React",
+     "demonstrated"
+    ],
+    [
+     "PostgreSQL",
+     "demonstrated"
+    ],
+    [
+     "REST APIs",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ],
+    [
+     "AWS",
+     "demonstrated"
+    ],
+    [
+     "CI/CD",
+     "demonstrated"
+    ],
+    [
+     "Agile",
+     "listed"
+    ],
+    [
+     "TypeScript",
+     "demonstrated"
+    ],
+    [
+     "Git",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "Django",
+    "GraphQL",
+    "Kubernetes",
+    "Stakeholder Management",
+    "Terraform"
+   ],
+   "keywords": [
+    [
+     "product",
+     2
+    ],
+    [
+     "deploy",
+     0
+    ],
+    [
+     "design",
+     2
+    ],
+    [
+     "services",
+     1
+    ],
+    [
+     "communicating",
+     1
+    ],
+    [
+     "healthcare",
+     0
+    ],
+    [
+     "maintain",
+     0
+    ],
+    [
+     "automated",
+     0
+    ],
+    [
+     "patient",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "software",
+     3
+    ],
+    [
+     "features",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 236,
+    "quantifiedBullets": 8,
+    "yearsFound": 7.5,
+    "yearsRequired": 5
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Django experience"
+    ],
+    [
+     "high",
+     "Show your GraphQL experience"
+    ],
+    [
+     "high",
+     "Show your Kubernetes experience"
+    ],
+    [
+     "high",
+     "Show your Stakeholder Management experience"
+    ],
+    [
+     "high",
+     "Prove Agile in a bullet, not just a list"
+    ],
+    [
+     "medium",
+     "Mention Terraform if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "1|junior": {
+   "overall": 15,
+   "scores": {
+    "skills": 15,
+    "semantic": 16,
+    "experience": 7,
+    "keywords": 8,
+    "structure": 76
+   },
+   "matched": [
+    [
+     "SQL",
+     "listed"
+    ],
+    [
+     "Communication",
+     "listed"
+    ],
+    [
+     "Python",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "Tableau",
+    "Power BI",
+    "A/B Testing",
+    "Data Visualization",
+    "Stakeholder Management",
+    "Pandas",
+    "Excel",
+    "Statistics",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "keywords": [
+    [
+     "customer",
+     0
+    ],
+    [
+     "sales",
+     0
+    ],
+    [
+     "behaviour",
+     0
+    ],
+    [
+     "dashboards",
+     1
+    ],
+    [
+     "inventory",
+     0
+    ],
+    [
+     "analytics",
+     0
+    ],
+    [
+     "regional",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "analyse",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "promotions",
+     0
+    ],
+    [
+     "clear",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 105,
+    "quantifiedBullets": 2,
+    "yearsFound": 1.1,
+    "yearsRequired": 2
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Tableau experience"
+    ],
+    [
+     "high",
+     "Show your Power BI experience"
+    ],
+    [
+     "high",
+     "Show your A/B Testing experience"
+    ],
+    [
+     "high",
+     "Show your Data Visualization experience"
+    ],
+    [
+     "high",
+     "Prove SQL in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Prove Communication in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Mention Snowflake if you have used it"
+    ],
+    [
+     "medium",
+     "Mention BigQuery if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "1|keyword_stuffed": {
+   "overall": 10,
+   "scores": {
+    "skills": 10,
+    "semantic": 13,
+    "experience": 0,
+    "keywords": 8,
+    "structure": 71
+   },
+   "matched": [
+    [
+     "Communication",
+     "listed"
+    ],
+    [
+     "Stakeholder Management",
+     "listed"
+    ],
+    [
+     "Python",
+     "listed"
+    ]
+   ],
+   "missing": [
+    "SQL",
+    "Tableau",
+    "Power BI",
+    "A/B Testing",
+    "Data Visualization",
+    "Pandas",
+    "Excel",
+    "Statistics",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "keywords": [
+    [
+     "customer",
+     1
+    ],
+    [
+     "sales",
+     0
+    ],
+    [
+     "behaviour",
+     0
+    ],
+    [
+     "dashboards",
+     0
+    ],
+    [
+     "inventory",
+     0
+    ],
+    [
+     "analytics",
+     0
+    ],
+    [
+     "regional",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "analyse",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "promotions",
+     0
+    ],
+    [
+     "clear",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 61,
+    "quantifiedBullets": 1,
+    "yearsFound": 5.8,
+    "yearsRequired": 2
+   },
+   "recs": [
+    [
+     "high",
+     "Show your SQL experience"
+    ],
+    [
+     "high",
+     "Show your Tableau experience"
+    ],
+    [
+     "high",
+     "Show your Power BI experience"
+    ],
+    [
+     "high",
+     "Show your A/B Testing experience"
+    ],
+    [
+     "high",
+     "Prove Communication in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Prove Stakeholder Management in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Prove Python in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Mention Snowflake if you have used it"
+    ],
+    [
+     "medium",
+     "Mention BigQuery if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "1|pretty_irrelevant": {
+   "overall": 17,
+   "scores": {
+    "skills": 15,
+    "semantic": 13,
+    "experience": 9,
+    "keywords": 17,
+    "structure": 92
+   },
+   "matched": [
+    [
+     "Communication",
+     "listed"
+    ],
+    [
+     "Stakeholder Management",
+     "listed"
+    ],
+    [
+     "Excel",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "SQL",
+    "Tableau",
+    "Power BI",
+    "A/B Testing",
+    "Data Visualization",
+    "Python",
+    "Pandas",
+    "Statistics",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "keywords": [
+    [
+     "customer",
+     0
+    ],
+    [
+     "sales",
+     0
+    ],
+    [
+     "behaviour",
+     0
+    ],
+    [
+     "dashboards",
+     0
+    ],
+    [
+     "inventory",
+     0
+    ],
+    [
+     "analytics",
+     1
+    ],
+    [
+     "regional",
+     1
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "analyse",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "promotions",
+     0
+    ],
+    [
+     "clear",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 164,
+    "quantifiedBullets": 5,
+    "yearsFound": 12.0,
+    "yearsRequired": 2
+   },
+   "recs": [
+    [
+     "high",
+     "Show your SQL experience"
+    ],
+    [
+     "high",
+     "Show your Tableau experience"
+    ],
+    [
+     "high",
+     "Show your Power BI experience"
+    ],
+    [
+     "high",
+     "Show your A/B Testing experience"
+    ],
+    [
+     "high",
+     "Prove Communication in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Prove Stakeholder Management in a bullet, not just a list"
+    ],
+    [
+     "medium",
+     "Mention Snowflake if you have used it"
+    ],
+    [
+     "medium",
+     "Mention BigQuery if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ]
+   ]
+  },
+  "1|relevant_messy": {
+   "overall": 22,
+   "scores": {
+    "skills": 25,
+    "semantic": 10,
+    "experience": 27,
+    "keywords": 8,
+    "structure": 28
+   },
+   "matched": [
+    [
+     "SQL",
+     "demonstrated"
+    ],
+    [
+     "Stakeholder Management",
+     "demonstrated"
+    ],
+    [
+     "Python",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "Tableau",
+    "Power BI",
+    "A/B Testing",
+    "Data Visualization",
+    "Communication",
+    "Pandas",
+    "Excel",
+    "Statistics",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "keywords": [
+    [
+     "customer",
+     0
+    ],
+    [
+     "sales",
+     0
+    ],
+    [
+     "behaviour",
+     0
+    ],
+    [
+     "dashboards",
+     1
+    ],
+    [
+     "inventory",
+     0
+    ],
+    [
+     "analytics",
+     0
+    ],
+    [
+     "regional",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "analyse",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "promotions",
+     0
+    ],
+    [
+     "clear",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 105,
+    "quantifiedBullets": 2,
+    "yearsFound": 10.3,
+    "yearsRequired": 2
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Tableau experience"
+    ],
+    [
+     "high",
+     "Show your Power BI experience"
+    ],
+    [
+     "high",
+     "Show your A/B Testing experience"
+    ],
+    [
+     "high",
+     "Show your Data Visualization experience"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Open with a short professional summary"
+    ],
+    [
+     "medium",
+     "Mention Snowflake if you have used it"
+    ],
+    [
+     "medium",
+     "Mention BigQuery if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "1|senior_gaps": {
+   "overall": 9,
+   "scores": {
+    "skills": 8,
+    "semantic": 0,
+    "experience": 5,
+    "keywords": 0,
+    "structure": 92
+   },
+   "matched": [
+    [
+     "SQL",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "Tableau",
+    "Power BI",
+    "A/B Testing",
+    "Data Visualization",
+    "Communication",
+    "Stakeholder Management",
+    "Python",
+    "Pandas",
+    "Excel",
+    "Statistics",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "keywords": [
+    [
+     "customer",
+     0
+    ],
+    [
+     "sales",
+     0
+    ],
+    [
+     "behaviour",
+     0
+    ],
+    [
+     "dashboards",
+     0
+    ],
+    [
+     "inventory",
+     0
+    ],
+    [
+     "analytics",
+     0
+    ],
+    [
+     "regional",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "analyse",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "promotions",
+     0
+    ],
+    [
+     "clear",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 138,
+    "quantifiedBullets": 4,
+    "yearsFound": 13.9,
+    "yearsRequired": 2
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Tableau experience"
+    ],
+    [
+     "high",
+     "Show your Power BI experience"
+    ],
+    [
+     "high",
+     "Show your A/B Testing experience"
+    ],
+    [
+     "high",
+     "Show your Data Visualization experience"
+    ],
+    [
+     "medium",
+     "Mention Snowflake if you have used it"
+    ],
+    [
+     "medium",
+     "Mention BigQuery if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ]
+   ]
+  },
+  "1|strong": {
+   "overall": 26,
+   "scores": {
+    "skills": 28,
+    "semantic": 7,
+    "experience": 27,
+    "keywords": 8,
+    "structure": 100
+   },
+   "matched": [
+    [
+     "SQL",
+     "demonstrated"
+    ],
+    [
+     "Communication",
+     "listed"
+    ],
+    [
+     "Stakeholder Management",
+     "demonstrated"
+    ],
+    [
+     "Python",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "Tableau",
+    "Power BI",
+    "A/B Testing",
+    "Data Visualization",
+    "Pandas",
+    "Excel",
+    "Statistics",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "keywords": [
+    [
+     "customer",
+     0
+    ],
+    [
+     "sales",
+     0
+    ],
+    [
+     "behaviour",
+     0
+    ],
+    [
+     "dashboards",
+     0
+    ],
+    [
+     "inventory",
+     0
+    ],
+    [
+     "analytics",
+     0
+    ],
+    [
+     "regional",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "analyse",
+     0
+    ],
+    [
+     "design",
+     1
+    ],
+    [
+     "promotions",
+     0
+    ],
+    [
+     "clear",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 204,
+    "quantifiedBullets": 7,
+    "yearsFound": 9.1,
+    "yearsRequired": 2
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Tableau experience"
+    ],
+    [
+     "high",
+     "Show your Power BI experience"
+    ],
+    [
+     "high",
+     "Show your A/B Testing experience"
+    ],
+    [
+     "high",
+     "Show your Data Visualization experience"
+    ],
+    [
+     "high",
+     "Prove Communication in a bullet, not just a list"
+    ],
+    [
+     "medium",
+     "Mention Snowflake if you have used it"
+    ],
+    [
+     "medium",
+     "Mention BigQuery if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ]
+   ]
+  },
+  "1|tiny": {
+   "overall": 7,
+   "scores": {
+    "skills": 8,
+    "semantic": 4,
+    "experience": 7,
+    "keywords": 0,
+    "structure": 18
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "SQL",
+    "Tableau",
+    "Power BI",
+    "A/B Testing",
+    "Data Visualization",
+    "Communication",
+    "Stakeholder Management",
+    "Pandas",
+    "Excel",
+    "Statistics",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "keywords": [
+    [
+     "customer",
+     0
+    ],
+    [
+     "sales",
+     0
+    ],
+    [
+     "behaviour",
+     0
+    ],
+    [
+     "dashboards",
+     0
+    ],
+    [
+     "inventory",
+     0
+    ],
+    [
+     "analytics",
+     0
+    ],
+    [
+     "regional",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "analyse",
+     0
+    ],
+    [
+     "design",
+     0
+    ],
+    [
+     "promotions",
+     0
+    ],
+    [
+     "clear",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 7,
+    "quantifiedBullets": 0,
+    "yearsFound": null,
+    "yearsRequired": 2
+   },
+   "recs": [
+    [
+     "high",
+     "Show your SQL experience"
+    ],
+    [
+     "high",
+     "Show your Tableau experience"
+    ],
+    [
+     "high",
+     "Show your Power BI experience"
+    ],
+    [
+     "high",
+     "Show your A/B Testing experience"
+    ],
+    [
+     "medium",
+     "Open with a short professional summary"
+    ],
+    [
+     "medium",
+     "Mention Snowflake if you have used it"
+    ],
+    [
+     "medium",
+     "Mention BigQuery if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Add dates to your roles"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "1|sample": {
+   "overall": 24,
+   "scores": {
+    "skills": 20,
+    "semantic": 13,
+    "experience": 18,
+    "keywords": 33,
+    "structure": 100
+   },
+   "matched": [
+    [
+     "SQL",
+     "demonstrated"
+    ],
+    [
+     "Communication",
+     "listed"
+    ],
+    [
+     "Python",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "Tableau",
+    "Power BI",
+    "A/B Testing",
+    "Data Visualization",
+    "Stakeholder Management",
+    "Pandas",
+    "Excel",
+    "Statistics",
+    "Snowflake",
+    "BigQuery"
+   ],
+   "keywords": [
+    [
+     "customer",
+     1
+    ],
+    [
+     "sales",
+     0
+    ],
+    [
+     "behaviour",
+     0
+    ],
+    [
+     "dashboards",
+     0
+    ],
+    [
+     "inventory",
+     1
+    ],
+    [
+     "analytics",
+     1
+    ],
+    [
+     "regional",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "analyse",
+     0
+    ],
+    [
+     "design",
+     2
+    ],
+    [
+     "promotions",
+     0
+    ],
+    [
+     "clear",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 236,
+    "quantifiedBullets": 8,
+    "yearsFound": 7.5,
+    "yearsRequired": 2
+   },
+   "recs": [
+    [
+     "high",
+     "Show your Tableau experience"
+    ],
+    [
+     "high",
+     "Show your Power BI experience"
+    ],
+    [
+     "high",
+     "Show your A/B Testing experience"
+    ],
+    [
+     "high",
+     "Show your Data Visualization experience"
+    ],
+    [
+     "high",
+     "Prove Communication in a bullet, not just a list"
+    ],
+    [
+     "medium",
+     "Mention Snowflake if you have used it"
+    ],
+    [
+     "medium",
+     "Mention BigQuery if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "2|junior": {
+   "overall": 14,
+   "scores": {
+    "skills": 13,
+    "semantic": 11,
+    "experience": 10,
+    "keywords": 8,
+    "structure": 76
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "NLP",
+    "Machine Learning",
+    "PyTorch",
+    "spaCy",
+    "ETL",
+    "FastAPI",
+    "GCP",
+    "Collaboration",
+    "Deep Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "TensorFlow",
+    "Kubernetes"
+   ],
+   "keywords": [
+    [
+     "models",
+     0
+    ],
+    [
+     "product",
+     0
+    ],
+    [
+     "researchers",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "language",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "services",
+     0
+    ],
+    [
+     "legal",
+     0
+    ],
+    [
+     "serve",
+     0
+    ],
+    [
+     "shipping",
+     0
+    ],
+    [
+     "skills",
+     1
+    ],
+    [
+     "train",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 105,
+    "quantifiedBullets": 2,
+    "yearsFound": 1.1,
+    "yearsRequired": 3
+   },
+   "recs": [
+    [
+     "high",
+     "Show your NLP experience"
+    ],
+    [
+     "high",
+     "Show your Machine Learning experience"
+    ],
+    [
+     "high",
+     "Show your PyTorch experience"
+    ],
+    [
+     "high",
+     "Show your spaCy experience"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Mention TensorFlow if you have used it"
+    ],
+    [
+     "medium",
+     "Mention Kubernetes if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "2|keyword_stuffed": {
+   "overall": 10,
+   "scores": {
+    "skills": 7,
+    "semantic": 10,
+    "experience": 0,
+    "keywords": 17,
+    "structure": 71
+   },
+   "matched": [
+    [
+     "Python",
+     "listed"
+    ],
+    [
+     "Docker",
+     "listed"
+    ],
+    [
+     "Kubernetes",
+     "listed"
+    ]
+   ],
+   "missing": [
+    "NLP",
+    "Machine Learning",
+    "PyTorch",
+    "spaCy",
+    "ETL",
+    "FastAPI",
+    "GCP",
+    "Collaboration",
+    "Deep Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "TensorFlow"
+   ],
+   "keywords": [
+    [
+     "models",
+     0
+    ],
+    [
+     "product",
+     0
+    ],
+    [
+     "researchers",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "language",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "services",
+     0
+    ],
+    [
+     "legal",
+     0
+    ],
+    [
+     "serve",
+     0
+    ],
+    [
+     "shipping",
+     0
+    ],
+    [
+     "skills",
+     1
+    ],
+    [
+     "train",
+     1
+    ]
+   ],
+   "stats": {
+    "words": 61,
+    "quantifiedBullets": 1,
+    "yearsFound": 5.8,
+    "yearsRequired": 3
+   },
+   "recs": [
+    [
+     "high",
+     "Show your NLP experience"
+    ],
+    [
+     "high",
+     "Show your Machine Learning experience"
+    ],
+    [
+     "high",
+     "Show your PyTorch experience"
+    ],
+    [
+     "high",
+     "Show your spaCy experience"
+    ],
+    [
+     "high",
+     "Prove Python in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Prove Docker in a bullet, not just a list"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Mention TensorFlow if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "2|pretty_irrelevant": {
+   "overall": 7,
+   "scores": {
+    "skills": 0,
+    "semantic": 3,
+    "experience": 0,
+    "keywords": 17,
+    "structure": 92
+   },
+   "matched": [],
+   "missing": [
+    "NLP",
+    "Machine Learning",
+    "PyTorch",
+    "spaCy",
+    "Python",
+    "ETL",
+    "FastAPI",
+    "Docker",
+    "GCP",
+    "Collaboration",
+    "Deep Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "TensorFlow",
+    "Kubernetes"
+   ],
+   "keywords": [
+    [
+     "models",
+     0
+    ],
+    [
+     "product",
+     1
+    ],
+    [
+     "researchers",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "language",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "services",
+     0
+    ],
+    [
+     "legal",
+     0
+    ],
+    [
+     "serve",
+     0
+    ],
+    [
+     "shipping",
+     0
+    ],
+    [
+     "skills",
+     1
+    ],
+    [
+     "train",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 164,
+    "quantifiedBullets": 5,
+    "yearsFound": 12.0,
+    "yearsRequired": 3
+   },
+   "recs": [
+    [
+     "high",
+     "Show your NLP experience"
+    ],
+    [
+     "high",
+     "Show your Machine Learning experience"
+    ],
+    [
+     "high",
+     "Show your PyTorch experience"
+    ],
+    [
+     "high",
+     "Show your spaCy experience"
+    ],
+    [
+     "medium",
+     "Mention TensorFlow if you have used it"
+    ],
+    [
+     "medium",
+     "Mention Kubernetes if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Make your relevant years visible"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ]
+   ]
+  },
+  "2|relevant_messy": {
+   "overall": 15,
+   "scores": {
+    "skills": 17,
+    "semantic": 13,
+    "experience": 14,
+    "keywords": 8,
+    "structure": 28
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ],
+    [
+     "Kubernetes",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "NLP",
+    "Machine Learning",
+    "PyTorch",
+    "spaCy",
+    "ETL",
+    "FastAPI",
+    "GCP",
+    "Collaboration",
+    "Deep Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "TensorFlow"
+   ],
+   "keywords": [
+    [
+     "models",
+     0
+    ],
+    [
+     "product",
+     0
+    ],
+    [
+     "researchers",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "language",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "services",
+     3
+    ],
+    [
+     "legal",
+     0
+    ],
+    [
+     "serve",
+     0
+    ],
+    [
+     "shipping",
+     0
+    ],
+    [
+     "skills",
+     0
+    ],
+    [
+     "train",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 105,
+    "quantifiedBullets": 2,
+    "yearsFound": 10.3,
+    "yearsRequired": 3
+   },
+   "recs": [
+    [
+     "high",
+     "Show your NLP experience"
+    ],
+    [
+     "high",
+     "Show your Machine Learning experience"
+    ],
+    [
+     "high",
+     "Show your PyTorch experience"
+    ],
+    [
+     "high",
+     "Show your spaCy experience"
+    ],
+    [
+     "high",
+     "Add a number to these bullets"
+    ],
+    [
+     "medium",
+     "Open with a short professional summary"
+    ],
+    [
+     "medium",
+     "Mention TensorFlow if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "2|senior_gaps": {
+   "overall": 13,
+   "scores": {
+    "skills": 7,
+    "semantic": 8,
+    "experience": 7,
+    "keywords": 25,
+    "structure": 92
+   },
+   "matched": [
+    [
+     "Docker",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "NLP",
+    "Machine Learning",
+    "PyTorch",
+    "spaCy",
+    "Python",
+    "ETL",
+    "FastAPI",
+    "GCP",
+    "Collaboration",
+    "Deep Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "TensorFlow",
+    "Kubernetes"
+   ],
+   "keywords": [
+    [
+     "models",
+     0
+    ],
+    [
+     "product",
+     0
+    ],
+    [
+     "researchers",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "language",
+     0
+    ],
+    [
+     "pipelines",
+     1
+    ],
+    [
+     "services",
+     1
+    ],
+    [
+     "legal",
+     0
+    ],
+    [
+     "serve",
+     0
+    ],
+    [
+     "shipping",
+     0
+    ],
+    [
+     "skills",
+     1
+    ],
+    [
+     "train",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 138,
+    "quantifiedBullets": 4,
+    "yearsFound": 13.9,
+    "yearsRequired": 3
+   },
+   "recs": [
+    [
+     "high",
+     "Show your NLP experience"
+    ],
+    [
+     "high",
+     "Show your Machine Learning experience"
+    ],
+    [
+     "high",
+     "Show your PyTorch experience"
+    ],
+    [
+     "high",
+     "Show your spaCy experience"
+    ],
+    [
+     "medium",
+     "Mention TensorFlow if you have used it"
+    ],
+    [
+     "medium",
+     "Mention Kubernetes if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ]
+   ]
+  },
+  "2|strong": {
+   "overall": 21,
+   "scores": {
+    "skills": 17,
+    "semantic": 14,
+    "experience": 14,
+    "keywords": 33,
+    "structure": 100
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ],
+    [
+     "Kubernetes",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "NLP",
+    "Machine Learning",
+    "PyTorch",
+    "spaCy",
+    "ETL",
+    "FastAPI",
+    "GCP",
+    "Collaboration",
+    "Deep Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "TensorFlow"
+   ],
+   "keywords": [
+    [
+     "models",
+     0
+    ],
+    [
+     "product",
+     1
+    ],
+    [
+     "researchers",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "language",
+     0
+    ],
+    [
+     "pipelines",
+     1
+    ],
+    [
+     "services",
+     2
+    ],
+    [
+     "legal",
+     0
+    ],
+    [
+     "serve",
+     0
+    ],
+    [
+     "shipping",
+     0
+    ],
+    [
+     "skills",
+     1
+    ],
+    [
+     "train",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 204,
+    "quantifiedBullets": 7,
+    "yearsFound": 9.1,
+    "yearsRequired": 3
+   },
+   "recs": [
+    [
+     "high",
+     "Show your NLP experience"
+    ],
+    [
+     "high",
+     "Show your Machine Learning experience"
+    ],
+    [
+     "high",
+     "Show your PyTorch experience"
+    ],
+    [
+     "high",
+     "Show your spaCy experience"
+    ],
+    [
+     "medium",
+     "Mention TensorFlow if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ]
+   ]
+  },
+  "2|tiny": {
+   "overall": 6,
+   "scores": {
+    "skills": 7,
+    "semantic": 7,
+    "experience": 5,
+    "keywords": 0,
+    "structure": 18
+   },
+   "matched": [
+    [
+     "Python",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "NLP",
+    "Machine Learning",
+    "PyTorch",
+    "spaCy",
+    "ETL",
+    "FastAPI",
+    "Docker",
+    "GCP",
+    "Collaboration",
+    "Deep Learning",
+    "Pandas",
+    "NumPy",
+    "Scikit-learn",
+    "TensorFlow",
+    "Kubernetes"
+   ],
+   "keywords": [
+    [
+     "models",
+     0
+    ],
+    [
+     "product",
+     0
+    ],
+    [
+     "researchers",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "language",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "services",
+     0
+    ],
+    [
+     "legal",
+     0
+    ],
+    [
+     "serve",
+     0
+    ],
+    [
+     "shipping",
+     0
+    ],
+    [
+     "skills",
+     0
+    ],
+    [
+     "train",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 7,
+    "quantifiedBullets": 0,
+    "yearsFound": null,
+    "yearsRequired": 3
+   },
+   "recs": [
+    [
+     "high",
+     "Show your NLP experience"
+    ],
+    [
+     "high",
+     "Show your Machine Learning experience"
+    ],
+    [
+     "high",
+     "Show your PyTorch experience"
+    ],
+    [
+     "high",
+     "Show your spaCy experience"
+    ],
+    [
+     "medium",
+     "Open with a short professional summary"
+    ],
+    [
+     "medium",
+     "Mention TensorFlow if you have used it"
+    ],
+    [
+     "medium",
+     "Mention Kubernetes if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "medium",
+     "Add dates to your roles"
+    ],
+    [
+     "low",
+     "Add more detail"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  },
+  "2|sample": {
+   "overall": 40,
+   "scores": {
+    "skills": 40,
+    "semantic": 21,
+    "experience": 43,
+    "keywords": 25,
+    "structure": 100
+   },
+   "matched": [
+    [
+     "NLP",
+     "demonstrated"
+    ],
+    [
+     "Machine Learning",
+     "demonstrated"
+    ],
+    [
+     "spaCy",
+     "demonstrated"
+    ],
+    [
+     "Python",
+     "demonstrated"
+    ],
+    [
+     "Docker",
+     "demonstrated"
+    ],
+    [
+     "Scikit-learn",
+     "demonstrated"
+    ]
+   ],
+   "missing": [
+    "PyTorch",
+    "ETL",
+    "FastAPI",
+    "GCP",
+    "Collaboration",
+    "Deep Learning",
+    "Pandas",
+    "NumPy",
+    "TensorFlow",
+    "Kubernetes"
+   ],
+   "keywords": [
+    [
+     "models",
+     0
+    ],
+    [
+     "product",
+     2
+    ],
+    [
+     "researchers",
+     0
+    ],
+    [
+     "evaluate",
+     0
+    ],
+    [
+     "language",
+     0
+    ],
+    [
+     "pipelines",
+     0
+    ],
+    [
+     "services",
+     1
+    ],
+    [
+     "legal",
+     0
+    ],
+    [
+     "serve",
+     0
+    ],
+    [
+     "shipping",
+     0
+    ],
+    [
+     "skills",
+     1
+    ],
+    [
+     "train",
+     0
+    ]
+   ],
+   "stats": {
+    "words": 236,
+    "quantifiedBullets": 8,
+    "yearsFound": 7.5,
+    "yearsRequired": 3
+   },
+   "recs": [
+    [
+     "high",
+     "Show your PyTorch experience"
+    ],
+    [
+     "high",
+     "Show your ETL experience"
+    ],
+    [
+     "high",
+     "Show your FastAPI experience"
+    ],
+    [
+     "high",
+     "Show your GCP experience"
+    ],
+    [
+     "medium",
+     "Mention TensorFlow if you have used it"
+    ],
+    [
+     "medium",
+     "Mention Kubernetes if you have used it"
+    ],
+    [
+     "medium",
+     "Mirror the language of the job description"
+    ],
+    [
+     "low",
+     "List relevant certifications"
+    ]
+   ]
+  }
+ },
+ "insights": [
+  {
+   "seniority": "Senior",
+   "years": 5,
+   "workMode": "Not stated",
+   "required": [
+    {
+     "name": "Python",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "React",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Django",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "PostgreSQL",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "REST APIs",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "GraphQL",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Docker",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "Kubernetes",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "AWS",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "CI/CD",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "Agile",
+     "category": "soft",
+     "importance": "required"
+    },
+    {
+     "name": "Stakeholder Management",
+     "category": "soft",
+     "importance": "required"
+    },
+    {
+     "name": "TypeScript",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Git",
+     "category": "tool",
+     "importance": "required"
+    }
+   ],
+   "preferred": [
+    {
+     "name": "Terraform",
+     "category": "tool",
+     "importance": "preferred"
+    }
+   ],
+   "keywords": [
+    "product",
+    "deploy",
+    "design",
+    "services",
+    "communicating",
+    "healthcare",
+    "stakeholders",
+    "kubernetes",
+    "maintain",
+    "automated",
+    "developer",
+    "patient"
+   ],
+   "responsibilities": [
+    "Design and build features end to end with Python, Django and React.",
+    "Build and maintain REST APIs and GraphQL services backed by PostgreSQL.",
+    "Deploy services with Docker and Kubernetes on AWS, using CI/CD pipelines.",
+    "Write automated tests and review code to keep quality high.",
+    "Work with product managers and designers in an Agile team, communicating clearly with stakeholders.",
+    "5+ years of professional software development experience."
+   ],
+   "words": 129
+  },
+  {
+   "seniority": "Not stated",
+   "years": 2,
+   "workMode": "Not stated",
+   "required": [
+    {
+     "name": "SQL",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Tableau",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "Power BI",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "A/B Testing",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Data Visualization",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Communication",
+     "category": "soft",
+     "importance": "required"
+    },
+    {
+     "name": "Stakeholder Management",
+     "category": "soft",
+     "importance": "required"
+    },
+    {
+     "name": "Python",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Pandas",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Excel",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "Statistics",
+     "category": "technical",
+     "importance": "required"
+    }
+   ],
+   "preferred": [
+    {
+     "name": "Snowflake",
+     "category": "tool",
+     "importance": "preferred"
+    },
+    {
+     "name": "BigQuery",
+     "category": "tool",
+     "importance": "preferred"
+    }
+   ],
+   "keywords": [
+    "data",
+    "customer",
+    "sales",
+    "communication",
+    "visualization",
+    "behaviour",
+    "dashboards",
+    "inventory",
+    "northwind",
+    "stakeholders",
+    "statistics",
+    "analytics"
+   ],
+   "responsibilities": [
+    "Write SQL to analyse sales, inventory and customer behaviour.",
+    "Build dashboards in Tableau or Power BI for regional managers.",
+    "Design and evaluate A/B testing for pricing and promotions.",
+    "Present findings to stakeholders with clear communication and data visualization.",
+    "2+ years of experience in an analytics role.",
+    "Strong SQL and Excel, and working knowledge of Python with Pandas."
+   ],
+   "words": 95
+  },
+  {
+   "seniority": "Not stated",
+   "years": 3,
+   "workMode": "Not stated",
+   "required": [
+    {
+     "name": "NLP",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Machine Learning",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "PyTorch",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "spaCy",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Python",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "ETL",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "FastAPI",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Docker",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "GCP",
+     "category": "tool",
+     "importance": "required"
+    },
+    {
+     "name": "Collaboration",
+     "category": "soft",
+     "importance": "required"
+    },
+    {
+     "name": "Deep Learning",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Pandas",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "NumPy",
+     "category": "technical",
+     "importance": "required"
+    },
+    {
+     "name": "Scikit-learn",
+     "category": "technical",
+     "importance": "required"
+    }
+   ],
+   "preferred": [
+    {
+     "name": "TensorFlow",
+     "category": "technical",
+     "importance": "preferred"
+    },
+    {
+     "name": "Kubernetes",
+     "category": "tool",
+     "importance": "preferred"
+    }
+   ],
+   "keywords": [
+    "learning",
+    "models",
+    "product",
+    "machine",
+    "kubernetes",
+    "researchers",
+    "evaluate",
+    "language",
+    "pipelines",
+    "parsec",
+    "scikit",
+    "services"
+   ],
+   "responsibilities": [
+    "Train and evaluate NLP models with PyTorch and spaCy.",
+    "Build data pipelines and ETL jobs in Python.",
+    "Serve models behind FastAPI services on GCP with Docker.",
+    "Collaborate with researchers and product teams in a cross-functional setting.",
+    "3+ years of experience in machine learning or deep learning.",
+    "Strong Python, NumPy, Pandas and Scikit-learn skills."
+   ],
+   "words": 98
+  }
+ ],
+ "ats": {
+  "junior": [
+   [
+    "contact",
+    "pass"
+   ],
+   [
+    "headings",
+    "pass"
+   ],
+   [
+    "dates",
+    "pass"
+   ],
+   [
+    "layout",
+    "pass"
+   ],
+   [
+    "symbols",
+    "pass"
+   ],
+   [
+    "bullets",
+    "warn"
+   ],
+   [
+    "metrics",
+    "warn"
+   ],
+   [
+    "length",
+    "warn"
+   ],
+   [
+    "links",
+    "pass"
+   ],
+   [
+    "caps",
+    "pass"
+   ]
+  ],
+  "keyword_stuffed": [
+   [
+    "contact",
+    "pass"
+   ],
+   [
+    "headings",
+    "pass"
+   ],
+   [
+    "dates",
+    "pass"
+   ],
+   [
+    "layout",
+    "pass"
+   ],
+   [
+    "symbols",
+    "pass"
+   ],
+   [
+    "bullets",
+    "warn"
+   ],
+   [
+    "metrics",
+    "warn"
+   ],
+   [
+    "length",
+    "warn"
+   ],
+   [
+    "links",
+    "warn"
+   ],
+   [
+    "caps",
+    "pass"
+   ]
+  ],
+  "pretty_irrelevant": [
+   [
+    "contact",
+    "pass"
+   ],
+   [
+    "headings",
+    "pass"
+   ],
+   [
+    "dates",
+    "pass"
+   ],
+   [
+    "layout",
+    "pass"
+   ],
+   [
+    "symbols",
+    "pass"
+   ],
+   [
+    "bullets",
+    "pass"
+   ],
+   [
+    "metrics",
+    "pass"
+   ],
+   [
+    "length",
+    "warn"
+   ],
+   [
+    "links",
+    "pass"
+   ],
+   [
+    "caps",
+    "pass"
+   ]
+  ],
+  "relevant_messy": [
+   [
+    "contact",
+    "pass"
+   ],
+   [
+    "headings",
+    "fail"
+   ],
+   [
+    "dates",
+    "pass"
+   ],
+   [
+    "layout",
+    "pass"
+   ],
+   [
+    "symbols",
+    "pass"
+   ],
+   [
+    "bullets",
+    "fail"
+   ],
+   [
+    "metrics",
+    "fail"
+   ],
+   [
+    "length",
+    "warn"
+   ],
+   [
+    "links",
+    "warn"
+   ],
+   [
+    "caps",
+    "pass"
+   ]
+  ],
+  "senior_gaps": [
+   [
+    "contact",
+    "pass"
+   ],
+   [
+    "headings",
+    "pass"
+   ],
+   [
+    "dates",
+    "pass"
+   ],
+   [
+    "layout",
+    "pass"
+   ],
+   [
+    "symbols",
+    "pass"
+   ],
+   [
+    "bullets",
+    "warn"
+   ],
+   [
+    "metrics",
+    "pass"
+   ],
+   [
+    "length",
+    "warn"
+   ],
+   [
+    "links",
+    "pass"
+   ],
+   [
+    "caps",
+    "pass"
+   ]
+  ],
+  "strong": [
+   [
+    "contact",
+    "pass"
+   ],
+   [
+    "headings",
+    "pass"
+   ],
+   [
+    "dates",
+    "pass"
+   ],
+   [
+    "layout",
+    "pass"
+   ],
+   [
+    "symbols",
+    "pass"
+   ],
+   [
+    "bullets",
+    "pass"
+   ],
+   [
+    "metrics",
+    "pass"
+   ],
+   [
+    "length",
+    "warn"
+   ],
+   [
+    "links",
+    "pass"
+   ],
+   [
+    "caps",
+    "pass"
+   ]
+  ],
+  "tiny": [
+   [
+    "contact",
+    "warn"
+   ],
+   [
+    "headings",
+    "fail"
+   ],
+   [
+    "dates",
+    "fail"
+   ],
+   [
+    "layout",
+    "pass"
+   ],
+   [
+    "symbols",
+    "pass"
+   ],
+   [
+    "bullets",
+    "fail"
+   ],
+   [
+    "metrics",
+    "fail"
+   ],
+   [
+    "length",
+    "warn"
+   ],
+   [
+    "links",
+    "warn"
+   ],
+   [
+    "caps",
+    "pass"
+   ]
+  ],
+  "sample": [
+   [
+    "contact",
+    "pass"
+   ],
+   [
+    "headings",
+    "pass"
+   ],
+   [
+    "dates",
+    "pass"
+   ],
+   [
+    "layout",
+    "pass"
+   ],
+   [
+    "symbols",
+    "pass"
+   ],
+   [
+    "bullets",
+    "pass"
+   ],
+   [
+    "metrics",
+    "pass"
+   ],
+   [
+    "length",
+    "warn"
+   ],
+   [
+    "links",
+    "pass"
+   ],
+   [
+    "caps",
+    "pass"
+   ]
+  ]
+ }
+}

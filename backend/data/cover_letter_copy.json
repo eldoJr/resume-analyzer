@@ -1,0 +1,122 @@
+{
+ "en": {
+  "greet": {
+   "formal": {
+    "with_company": "Dear {company} hiring team,",
+    "without_company": "Dear hiring manager,"
+   },
+   "friendly": {
+    "with_company": "Dear {company} hiring team,",
+    "without_company": "Dear hiring manager,"
+   }
+  },
+  "open": {
+   "formal": {
+    "with_company": "I am writing to apply for the {title} position at {company}. My background aligns closely with the requirements of the role.",
+    "without_company": "I am writing to apply for the {title} position. My background aligns closely with the requirements of the role."
+   },
+   "friendly": {
+    "with_company": "I was excited to see the {title} opening at {company}, and I think I could be a strong fit.",
+    "without_company": "I was excited to see the {title} opening, and I think I could be a strong fit."
+   }
+  },
+  "close": {
+   "formal": "Thank you for your time and consideration. I would welcome the opportunity to discuss my application.",
+   "friendly": "Thanks for reading. I would love to chat about how I can help the team."
+  },
+  "sign": "Kind regards,",
+  "skills": "I bring hands-on experience with {list}, which I have used to deliver production work.",
+  "years": "Across {years}+ years of professional experience, I have focused on clear communication and measurable results.",
+  "gap": "I am also keen to deepen my work with {list}."
+ },
+ "es": {
+  "greet": {
+   "formal": {
+    "with_company": "Estimado equipo de selección de {company}:",
+    "without_company": "Estimado responsable de selección:"
+   },
+   "friendly": {
+    "with_company": "Estimado equipo de selección de {company}:",
+    "without_company": "Estimado responsable de selección:"
+   }
+  },
+  "open": {
+   "formal": {
+    "with_company": "Me dirijo a ustedes para postularme al puesto de {title} en {company}. Mi trayectoria coincide con los requisitos de la vacante.",
+    "without_company": "Me dirijo a ustedes para postularme al puesto de {title}. Mi trayectoria coincide con los requisitos de la vacante."
+   },
+   "friendly": {
+    "with_company": "Me entusiasmó ver la vacante de {title} en {company} y creo que encajo muy bien.",
+    "without_company": "Me entusiasmó ver la vacante de {title} y creo que encajo muy bien."
+   }
+  },
+  "close": {
+   "formal": "Agradezco su tiempo y consideración. Quedo a su disposición para comentar mi candidatura.",
+   "friendly": "Gracias por leerme. Me encantaría conversar sobre cómo puedo aportar al equipo."
+  },
+  "sign": "Atentamente,",
+  "skills": "Tengo experiencia práctica con {list}, que he aplicado en proyectos en producción.",
+  "years": "Con más de {years} años de experiencia profesional, me he centrado en comunicar con claridad y lograr resultados medibles.",
+  "gap": "También tengo interés en profundizar en {list}."
+ },
+ "fr": {
+  "greet": {
+   "formal": {
+    "with_company": "Madame, Monsieur, équipe de recrutement de {company},",
+    "without_company": "Madame, Monsieur,"
+   },
+   "friendly": {
+    "with_company": "Madame, Monsieur, équipe de recrutement de {company},",
+    "without_company": "Madame, Monsieur,"
+   }
+  },
+  "open": {
+   "formal": {
+    "with_company": "Je vous écris pour postuler au poste de {title} chez {company}. Mon parcours correspond aux exigences du poste.",
+    "without_company": "Je vous écris pour postuler au poste de {title}. Mon parcours correspond aux exigences du poste."
+   },
+   "friendly": {
+    "with_company": "J’ai été ravi(e) de découvrir l’offre de {title} chez {company} et je pense pouvoir y contribuer.",
+    "without_company": "J’ai été ravi(e) de découvrir l’offre de {title} et je pense pouvoir y contribuer."
+   }
+  },
+  "close": {
+   "formal": "Je vous remercie de votre attention et reste à votre disposition pour un entretien.",
+   "friendly": "Merci de m’avoir lu(e). Je serais ravi(e) d’échanger sur ma contribution à l’équipe."
+  },
+  "sign": "Cordialement,",
+  "skills": "J’ai une expérience concrète de {list}, utilisée sur des projets en production.",
+  "years": "Avec plus de {years} ans d’expérience, je privilégie une communication claire et des résultats mesurables.",
+  "gap": "Je souhaite également approfondir {list}."
+ },
+ "de": {
+  "greet": {
+   "formal": {
+    "with_company": "Sehr geehrtes {company}-Recruiting-Team,",
+    "without_company": "Sehr geehrte Damen und Herren,"
+   },
+   "friendly": {
+    "with_company": "Sehr geehrtes {company}-Recruiting-Team,",
+    "without_company": "Sehr geehrte Damen und Herren,"
+   }
+  },
+  "open": {
+   "formal": {
+    "with_company": "hiermit bewerbe ich mich auf die Position {title} bei {company}. Mein Profil passt eng zu den Anforderungen der Stelle.",
+    "without_company": "hiermit bewerbe ich mich auf die Position {title}. Mein Profil passt eng zu den Anforderungen der Stelle."
+   },
+   "friendly": {
+    "with_company": "Ich habe mich sehr über die Ausschreibung {title} bei {company} gefreut und denke, dass ich gut passe.",
+    "without_company": "Ich habe mich sehr über die Ausschreibung {title} gefreut und denke, dass ich gut passe."
+   }
+  },
+  "close": {
+   "formal": "Vielen Dank für Ihre Zeit. Über ein persönliches Gespräch freue ich mich sehr.",
+   "friendly": "Danke fürs Lesen. Ich freue mich auf ein Gespräch darüber, wie ich das Team unterstützen kann."
+  },
+  "sign": "Mit freundlichen Grüßen,",
+  "skills": "Ich bringe praktische Erfahrung mit {list} mit und habe sie in produktiven Projekten eingesetzt.",
+  "years": "In über {years} Jahren Berufserfahrung lag mein Fokus auf klarer Kommunikation und messbaren Ergebnissen.",
+  "gap": "Außerdem möchte ich mein Wissen in {list} vertiefen."
+ }
+}

@@ -1,0 +1,3 @@
+Chris Lee
+chris@example.com
+Developer. Knows some Python.
